@@ -1,0 +1,44 @@
+{
+  "smoke_test": false,
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "method": "LoRA (fp32, CPU)",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "quantization": null,
+  "learning_rate": 0.0002,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 8,
+  "epochs": 1,
+  "max_seq_len": 1280,
+  "optimizer_steps": 57,
+  "train_examples": 458,
+  "val_examples": 62,
+  "dropped_over_length": [
+    0,
+    0
+  ],
+  "trainable_params": 2162688,
+  "total_params": 496195456,
+  "trainable_pct": 0.43585405183557346,
+  "train_seconds": 4368.7,
+  "initial_val_loss": 1.0470627454980728,
+  "final_val_loss": 0.5081824349509853,
+  "final_train_loss": 0.2537388775963336,
+  "peak_gpu_mem_gb": null,
+  "hardware": {
+    "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "cpu_count": 4,
+    "torch": "2.15.0+cu132",
+    "cuda_available": false
+  },
+  "adapter_dir": "results/phase3/adapter"
+}

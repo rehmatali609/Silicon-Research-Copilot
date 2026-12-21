@@ -1,0 +1,13 @@
+2026-12-15 17:56:11,533 | INFO | phase1 | [encoder_only] train=1520 val=268 vocab=5497 params=1101061 steps=576
+2026-12-15 17:56:19,276 | INFO | phase1 | [encoder_only] epoch 1 train_loss=1.4173 val={'loss': 1.3178, 'accuracy': 0.5261}
+2026-12-15 17:56:26,722 | INFO | phase1 | [encoder_only] epoch 2 train_loss=1.3308 val={'loss': 1.0826, 'accuracy': 0.6343}
+2026-12-15 17:56:34,724 | INFO | phase1 | [encoder_only] epoch 3 train_loss=0.6741 val={'loss': 0.4607, 'accuracy': 0.8321}
+2026-12-15 17:56:42,260 | INFO | phase1 | [encoder_only] epoch 4 train_loss=0.3278 val={'loss': 0.3942, 'accuracy': 0.8731}
+2026-12-15 17:56:50,049 | INFO | phase1 | [encoder_only] epoch 5 train_loss=0.1595 val={'loss': 0.3209, 'accuracy': 0.9104}
+2026-12-15 17:56:57,872 | INFO | phase1 | [encoder_only] epoch 6 train_loss=0.0794 val={'loss': 0.3675, 'accuracy': 0.8918}
+2026-12-15 17:57:05,615 | INFO | phase1 | [encoder_only] epoch 7 train_loss=0.0478 val={'loss': 0.3592, 'accuracy': 0.9067}
+2026-12-15 17:57:13,570 | INFO | phase1 | [encoder_only] epoch 8 train_loss=0.0260 val={'loss': 0.3647, 'accuracy': 0.903}
+2026-12-15 17:57:21,675 | INFO | phase1 | [encoder_only] epoch 9 train_loss=0.0202 val={'loss': 0.3885, 'accuracy': 0.9104}
+2026-12-15 17:57:29,513 | INFO | phase1 | [encoder_only] epoch 10 train_loss=0.0193 val={'loss': 0.3834, 'accuracy': 0.9104}
+2026-12-15 17:57:37,426 | INFO | phase1 | [encoder_only] epoch 11 train_loss=0.0169 val={'loss': 0.3838, 'accuracy': 0.9142}
+2026-12-15 17:57:45,339 | INFO | phase1 | [encoder_only] epoch 12 train_loss=0.0155 val={'loss': 0.3838, 'accuracy': 0.9104}

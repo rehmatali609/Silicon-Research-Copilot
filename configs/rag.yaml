@@ -1,0 +1,53 @@
+# Phase 2 - Retrieval-Augmented Generation
+seed: 42
+corpus:
+  manifest: data/documents/corpus_manifest.yaml
+  pdf_dir: data/documents/pdfs
+  abstracts_dir: data/documents/abstracts
+  processed_dir: data/processed
+chunking:
+  strategy: section_aware      # section_aware | fixed
+  chunk_size_chars: 900
+  overlap_chars: 150
+  min_chunk_chars: 200
+  drop_references: true        # do not index bibliography pages
+embeddings:
+  model_name: BAAI/bge-small-en-v1.5   # MIT licence, 33M params, 384-d, CPU friendly
+  query_instruction: "Represent this sentence for searching relevant passages: "
+  batch_size: 32
+  normalize: true
+index:
+  backend: faiss               # FAISS IndexFlatIP (exact cosine on normalised vectors)
+  path: data/processed/index
+retrieval:
+  top_k: 4
+  mode: hybrid                 # dense | bm25 | hybrid
+  hybrid_alpha: 0.3            # weight on dense score; chosen on the SFT dev questions (results/metrics/retrieval_dev_tuning.csv), not on the benchmark
+  similarity_threshold: 0.60   # max dense cosine below this -> "Insufficient evidence"
+  candidate_pool: 30
+generation:
+  model_name: Qwen/Qwen2.5-0.5B-Instruct   # Apache-2.0
+  max_new_tokens: 160
+  temperature: 0.0              # greedy decoding for reproducibility
+  repetition_penalty: 1.1
+  max_context_chars_per_chunk: 700
+citation:
+  # LLM cites chunk ids like [P7_C012]; validator renders them as [PaperID, Section, p.N]
+  pattern: "\\[(P\\d+_C\\d+|A\\d+_C\\d+)\\]"
+  claim_support_threshold: 0.55   # cosine(sentence, cited chunk) for claim-level verification
+  insufficient_evidence_message: "Insufficient evidence: the indexed research corpus does not contain enough information to answer this question reliably."
+  out_of_domain_message: "This question is outside the scope of the Silicon Research Copilot (RISC-V, processor verification, ML for EDA, VLSI placement and hardware accelerators)."
+guardrails:
+  # Out-of-domain gate: cosine(query, domain prototype descriptions) below this -> refusal.
+  ood_threshold: 0.55
+  domain_prototypes:
+    - "RISC-V instruction set architecture and ISA extensions"
+    - "verification of RISC-V processors: formal verification, simulation, coverage, compliance tests"
+    - "machine learning for electronic design automation (EDA)"
+    - "VLSI placement and routing optimization in physical design"
+    - "reinforcement learning for chip placement and macro placement"
+    - "GPU-accelerated analytical placement with deep learning toolkits"
+    - "OpenROAD open-source RTL-to-GDSII layout tool chain"
+    - "hardware accelerators, domain-specific architectures, FPGA, CGRA, processing-in-memory"
+    - "deep neural network accelerators, dataflows, systolic arrays, energy efficiency"
+    - "DNN accelerator modelling, design space exploration and mapping"

@@ -1,0 +1,72 @@
+{
+  "encoder_only": {
+    "val_examples": 268,
+    "accuracy": 0.9104477611940298,
+    "macro_f1": 0.86593094848414,
+    "per_class_f1": {
+      "riscv_isa": 0.8,
+      "riscv_verification": 0.8717948717948718,
+      "eda": 0.8351648351648352,
+      "placement": 0.851063829787234,
+      "accelerators": 0.9716312056737588
+    },
+    "majority_class_baseline": 0.5261194029850746,
+    "confusion_matrix": {
+      "labels": [
+        "riscv_isa",
+        "riscv_verification",
+        "eda",
+        "placement",
+        "accelerators"
+      ],
+      "matrix": [
+        [
+          12,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          17,
+          1,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          38,
+          5,
+          1
+        ],
+        [
+          1,
+          0,
+          6,
+          40,
+          1
+        ],
+        [
+          2,
+          0,
+          1,
+          1,
+          137
+        ]
+      ]
+    }
+  },
+  "decoder_only": {
+    "val_loss": 5.008207003275554,
+    "val_perplexity": 149.63619826386886,
+    "vocab_size": 5497,
+    "uniform_baseline_perplexity": 5497
+  },
+  "encoder_decoder": {
+    "val_examples": 259,
+    "exact_match": 0.10810810810810811,
+    "token_f1": 0.16541727256012972
+  }
+}

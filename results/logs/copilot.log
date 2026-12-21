@@ -1,0 +1,62 @@
+2026-12-15 17:35:23,022 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=[] invalid=[] 97.4s
+2026-12-15 17:37:28,042 | INFO | copilot | Q='What are the two main components of Timeloop?' status=answered valid=[] invalid=[] 125.0s
+2026-12-15 17:39:32,878 | INFO | copilot | Q='What SPECint2017 score did the Tenstorrent Ascalon RISC-V co' status=answered valid=[] invalid=[] 124.8s
+2026-12-15 17:47:12,746 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=[] invalid=[] 432.1s
+2026-12-15 17:52:56,536 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=['P5_C001'] invalid=[] 22.0s
+2026-12-15 20:13:29,565 | INFO | copilot | Q='What is the RISC-V V-extension and how does it differ from c' status=answered valid=[] invalid=[] 10.8s
+2026-12-15 20:13:37,970 | INFO | copilot | Q='What does the RISC-V B-extension contain and which operation' status=answered valid=[] invalid=[] 8.4s
+2026-12-15 20:13:44,539 | INFO | copilot | Q='What is the purpose of the RISC-V hypervisor extension (H-ex' status=answered valid=[] invalid=[] 6.6s
+2026-12-15 20:14:00,224 | INFO | copilot | Q='How is a golden reference model used in processor verificati' status=answered valid=['P2_C026'] invalid=[] 6.4s
+2026-12-15 20:14:15,175 | INFO | copilot | Q="What is the Stage 0 'hello world' test in RISC-V CPU verific" status=answered valid=['P2_C033', 'P2_C034'] invalid=[] 14.9s
+2026-12-15 20:14:29,773 | INFO | copilot | Q='Which verification approach was used for the CV32E40P core a' status=answered valid=['P2_C043'] invalid=[] 14.6s
+2026-12-15 20:14:34,657 | INFO | copilot | Q='How does the RISC-V verification survey define formal verifi' status=answered valid=['P2_C089'] invalid=[] 4.9s
+2026-12-15 20:14:40,462 | INFO | copilot | Q='What is lithography hotspot detection and why is it performe' status=answered valid=[] invalid=[] 5.8s
+2026-12-15 20:14:44,953 | INFO | copilot | Q='What does high-level synthesis (HLS) do in the chip design f' status=answered valid=[] invalid=[] 4.5s
+2026-12-15 20:14:51,970 | INFO | copilot | Q='Into which two categories does the placement-optimization re' status=answered valid=['P4_C007', 'P4_C008'] invalid=[] 7.0s
+2026-12-15 20:15:08,712 | INFO | copilot | Q='How have the dominant VLSI placement algorithms evolved over' status=answered valid=['P4_C030', 'P4_C031', 'P4_C006', 'P9_C022'] invalid=[] 16.7s
+2026-12-15 20:15:16,682 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=['P9_C017'] invalid=[] 8.0s
+2026-12-15 20:15:28,482 | INFO | copilot | Q='How quickly does the RL chip placement method generate place' status=answered valid=['P5_C066'] invalid=[] 11.8s
+2026-12-15 20:15:32,594 | INFO | copilot | Q='Why did the RL chip placement work develop a graph neural ne' status=answered valid=['P5_C044'] invalid=[] 4.1s
+2026-12-15 20:15:40,808 | INFO | copilot | Q='What speedup does DREAMPlace achieve and compared with which' status=answered valid=['P6_C001'] invalid=[] 8.2s
+2026-12-15 20:15:54,244 | INFO | copilot | Q='What are the three steps of analytical placement described i' status=answered valid=['P6_C008'] invalid=[] 13.4s
+2026-12-15 20:16:01,831 | INFO | copilot | Q='What is the goal of the OpenROAD project?' status=answered valid=['P7_C004'] invalid=[] 7.6s
+2026-12-15 20:16:08,412 | INFO | copilot | Q='What is METRICS 2.0 in the OpenROAD project?' status=answered valid=['P7_C028'] invalid=[] 6.6s
+2026-12-15 20:16:15,640 | INFO | copilot | Q='How does the hardware accelerator survey structure its taxon' status=answered valid=['P8_C000'] invalid=[] 7.2s
+2026-12-15 20:16:19,231 | INFO | copilot | Q='Which technology is most adopted for processing-in-memory (P' status=answered valid=['P8_C115'] invalid=[] 3.6s
+2026-12-15 20:16:24,053 | INFO | copilot | Q='What is kernelized placement according to the intelligent an' status=answered valid=['P9_C035'] invalid=[] 4.8s
+2026-12-15 20:16:34,279 | INFO | copilot | Q='Into which three subareas does the ML-based routing survey g' status=answered valid=['P10_C003', 'P10_C015', 'P10_C035', 'P10_C000'] invalid=[] 10.2s
+2026-12-15 20:16:41,647 | INFO | copilot | Q='How can ReRAM be used in AI accelerators, according to the D' status=answered valid=[] invalid=[] 7.4s
+2026-12-15 20:16:57,253 | INFO | copilot | Q="How is the TPU's systolic array related to accelerator dataf" status=answered valid=['P11_C035', 'P8_C025', 'P14_C051'] invalid=[] 15.6s
+2026-12-15 20:17:08,044 | INFO | copilot | Q='Why are placement and routing considered challenging problem' status=answered valid=['P12_C001', 'P12_C003', 'P3_C010', 'P12_C004'] invalid=[] 10.8s
+2026-12-15 20:17:16,558 | INFO | copilot | Q='What is Quickloop and which accelerator does it explore?' status=answered valid=['P13_C002'] invalid=[] 8.5s
+2026-12-15 20:17:26,238 | INFO | copilot | Q='What constraints do edge DNN accelerators operate under comp' status=answered valid=['P14_C081'] invalid=[] 9.7s
+2026-12-15 20:17:38,932 | INFO | copilot | Q='How does the Eyeriss row-stationary dataflow decompose a con' status=answered valid=['P14_C088'] invalid=[] 12.7s
+2026-12-15 20:17:52,994 | INFO | copilot | Q='How much more energy efficient is the Eyeriss row-stationary' status=answered valid=['P15_C044'] invalid=[] 14.1s
+2026-12-15 20:17:58,146 | INFO | copilot | Q='What are the two main components of Timeloop?' status=answered valid=['P16_C018'] invalid=[] 5.2s
+2026-12-15 20:18:06,554 | INFO | copilot | Q='How do DREAMPlace and the reinforcement-learning chip placem' status=answered valid=[] invalid=[] 8.4s
+2026-12-15 20:18:17,700 | INFO | copilot | Q='Compare the dataflow of Eyeriss with the dataflow of the TPU' status=answered valid=['P15_C044'] invalid=[] 11.1s
+2026-12-15 20:18:32,205 | INFO | copilot | Q='What do the accelerator surveys in the corpus say about ReRA' status=answered valid=['P11_C039', 'P8_C115', 'P8_C114', 'P8_C258'] invalid=[] 14.5s
+2026-12-15 20:18:38,649 | INFO | copilot | Q='How do Timeloop and Quickloop differ in how they evaluate DN' status=answered valid=['P16_C051'] invalid=[] 6.4s
+2026-12-15 20:18:43,920 | INFO | copilot | Q='What clock frequency and die area did the 2024 OpenTitan Ear' status=answered valid=['P14_C126'] invalid=[] 5.3s
+2026-12-15 20:18:51,689 | INFO | copilot | Q='What is the retail price of the SiFive HiFive Unmatched RISC' status=answered valid=['P1_C010'] invalid=[] 7.8s
+2026-12-15 20:18:54,781 | INFO | copilot | Q='How many macros were placed by AlphaChip in the TPU v5e floo' status=answered valid=['P7_C013'] invalid=[] 3.1s
+2026-12-15 20:18:58,318 | INFO | copilot | Q='What SPECint2017 score did the Tenstorrent Ascalon RISC-V co' status=answered valid=['P1_C016'] invalid=[] 3.5s
+2026-12-15 20:19:05,561 | INFO | copilot | Q='What is the RISC-V V-extension and how does it differ from c' status=answered valid=['P1_C024'] invalid=[] 5.9s
+2026-12-15 20:19:14,154 | INFO | copilot | Q='What is the purpose of the RISC-V hypervisor extension (H-ex' status=answered valid=['P1_C029'] invalid=[] 5.4s
+2026-12-15 20:19:24,855 | INFO | copilot | Q='How is a golden reference model used in processor verificati' status=answered valid=['P2_C026'] invalid=[] 7.0s
+2026-12-15 20:19:32,014 | INFO | copilot | Q='Which verification approach was used for the CV32E40P core a' status=answered valid=['P2_C042'] invalid=[] 4.2s
+2026-12-15 20:19:36,261 | INFO | copilot | Q='How does the RISC-V verification survey define formal verifi' status=answered valid=['P2_C001'] invalid=[] 4.2s
+2026-12-15 20:19:39,662 | INFO | copilot | Q='What is lithography hotspot detection and why is it performe' status=answered valid=[] invalid=[] 3.4s
+2026-12-15 20:19:45,509 | INFO | copilot | Q='What does high-level synthesis (HLS) do in the chip design f' status=answered valid=['P3_C008'] invalid=[] 5.8s
+2026-12-15 20:19:53,817 | INFO | copilot | Q='How have the dominant VLSI placement algorithms evolved over' status=answered valid=['P4_C031'] invalid=[] 5.3s
+2026-12-15 20:19:59,252 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=['P5_C035'] invalid=[] 5.4s
+2026-12-15 20:20:16,575 | INFO | copilot | Q='What is the goal of the OpenROAD project?' status=answered valid=['P7_C004'] invalid=[] 5.2s
+2026-12-15 20:20:31,188 | INFO | copilot | Q='What is kernelized placement according to the intelligent an' status=answered valid=['P9_C035'] invalid=[] 5.8s
+2026-12-15 20:20:48,545 | INFO | copilot | Q='What is Quickloop and which accelerator does it explore?' status=answered valid=['P13_C002'] invalid=[] 4.9s
+2026-12-15 20:20:54,062 | INFO | copilot | Q='What constraints do edge DNN accelerators operate under comp' status=answered valid=[] invalid=[] 5.5s
+2026-12-15 20:21:05,928 | INFO | copilot | Q='What are the two main components of Timeloop?' status=answered valid=['P16_C018'] invalid=[] 5.0s
+2026-12-15 20:21:17,976 | INFO | copilot | Q='Compare the dataflow of Eyeriss with the dataflow of the TPU' status=answered valid=[] invalid=[] 9.0s
+2026-12-15 20:21:28,438 | INFO | copilot | Q='What clock frequency and die area did the 2024 OpenTitan Ear' status=answered valid=['P14_C119'] invalid=[] 5.1s
+2026-12-15 20:26:56,080 | INFO | copilot | Q='What are the two main components of Timeloop?' status=answered valid=['P16_C018'] invalid=[] 5.7s
+2026-12-15 20:27:00,630 | INFO | copilot | Q='What is the RISC-V B-extension?' status=answered valid=[] invalid=[] 4.5s
+2026-12-15 20:27:31,762 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=['P9_C017'] invalid=[] 7.4s

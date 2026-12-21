@@ -1,0 +1,15 @@
+2026-12-15 18:03:15,668 | INFO | sft_dataset | anchor pool: 1219 chunks (banned 95 benchmark-related chunks)
+2026-12-15 18:04:41,023 | INFO | sft_dataset | 50 examples
+2026-12-15 18:06:06,906 | INFO | sft_dataset | 100 examples
+2026-12-15 18:11:50,321 | INFO | sft_dataset | 150 examples
+2026-12-15 18:13:16,292 | INFO | sft_dataset | 200 examples
+2026-12-15 18:14:36,730 | INFO | sft_dataset | 250 examples
+2026-12-15 18:16:02,514 | INFO | sft_dataset | 300 examples
+2026-12-15 18:26:45,842 | INFO | sft_dataset | anchor pool: 1219 chunks (banned 95 benchmark-related chunks)
+2026-12-15 18:28:17,734 | INFO | sft_dataset | 50 examples
+2026-12-15 18:29:45,150 | INFO | sft_dataset | 100 examples
+2026-12-15 18:31:11,218 | INFO | sft_dataset | 150 examples
+2026-12-15 18:32:31,514 | INFO | sft_dataset | 200 examples
+2026-12-15 18:33:48,931 | INFO | sft_dataset | 250 examples
+2026-12-15 18:35:13,915 | INFO | sft_dataset | 300 examples
+2026-12-15 18:42:29,068 | INFO | sft_dataset | dataset: {'total': 520, 'train': 458, 'val': 62, 'by_kind': {'answerable': 330, 'multi_chunk': 80, 'insufficient': 70, 'out_of_domain': 40}, 'banned_benchmark_chunks': 95, 'question_generator': 'Qwen/Qwen2.5-0.5B-Instruct', 'leakage_checks': ['benchmark gold chunks and +/-1 neighbours never used as anchors', 'generated questions with cosine >= 0.85 to any benchmark question discarded', 'OOD training questions disjoint from benchmark OOD questions']}

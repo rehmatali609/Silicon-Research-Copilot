@@ -1,0 +1,7 @@
+2026-12-15 17:13:04,570 | INFO | build_index | Indexed 838 chunks (dim=384) in 30.6s
+2026-12-15 17:16:12,117 | INFO | build_index | Indexed 1240 chunks (dim=384) in 68.3s
+2026-12-15 17:19:59,450 | INFO | build_index | Indexed 1389 chunks (dim=384) in 57.4s
+2026-12-15 17:26:30,588 | INFO | build_index | Indexed 2367 chunks (dim=384) in 208.7s
+2026-12-15 17:30:33,018 | INFO | build_index | Indexed 946 chunks (dim=384) in 134.5s
+2026-12-15 20:24:03,430 | INFO | build_index | Indexed 2367 chunks (dim=384) in 45.1s
+2026-12-15 20:25:00,877 | INFO | build_index | Indexed 946 chunks (dim=384) in 47.1s

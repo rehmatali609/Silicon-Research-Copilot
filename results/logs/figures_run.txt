@@ -1,0 +1,9 @@
+wrote /home/user/Silicon_Research_Copilot/results/figures/architecture.png
+wrote /home/user/Silicon_Research_Copilot/results/figures/phase1_loss_curves.png
+wrote /home/user/Silicon_Research_Copilot/results/figures/retrieval_ablation.png
+wrote /home/user/Silicon_Research_Copilot/results/figures/threshold_separation.png
+wrote /home/user/Silicon_Research_Copilot/results/figures/benchmark_comparison.png
+wrote /home/user/Silicon_Research_Copilot/results/figures/latency.png
+wrote /home/user/Silicon_Research_Copilot/results/figures/phase3_lora_loss.png
+wrote results/metrics/failure_candidates.md
+ALLDONE

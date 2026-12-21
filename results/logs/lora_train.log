@@ -1,0 +1,22 @@
+2026-12-15 18:43:30,944 | INFO | lora | trainable params 2162688 / 496195456 (0.4359%)
+2026-12-15 18:45:14,457 | INFO | lora | trainable params 2162688 / 496195456 (0.4359%)
+2026-12-15 18:45:41,331 | INFO | lora | step 0 val_loss=1.3634 (base model, adapter initialised to zero)
+2026-12-15 18:50:01,875 | INFO | lora | step 4 val_loss=0.9226
+2026-12-15 18:50:02,029 | INFO | lora | done: {'smoke_test': True, 'base_model': 'Qwen/Qwen2.5-0.5B-Instruct', 'method': 'LoRA (fp32, CPU)', 'lora_r': 16, 'lora_alpha': 32, 'lora_dropout': 0.05, 'target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'], 'quantization': None, 'learning_rate': 0.0002, 'batch_size': 1, 'gradient_accumulation_steps': 8, 'effective_batch_size': 8, 'epochs': 1, 'max_seq_len': 1024, 'optimizer_steps': 4, 'train_examples': 32, 'val_examples': 8, 'dropped_over_length': (143, 15), 'trainable_params': 2162688, 'total_params': 496195456, 'trainable_pct': 0.43585405183557346, 'train_seconds': 260.5, 'initial_val_loss': 1.3633510693907738, 'final_val_loss': 0.9226111937314272, 'final_train_loss': 0.340454856865108, 'peak_gpu_mem_gb': None, 'hardware': {'platform': 'Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39', 'python': '3.13.18', 'cpu_count': 4, 'torch': '2.15.0+cu132', 'cuda_available': False}, 'adapter_dir': 'results/phase3/adapter_smoke'}
+2026-12-15 18:50:13,603 | INFO | lora | trainable params 2162688 / 496195456 (0.4359%)
+2026-12-15 18:50:26,812 | INFO | lora | trainable params 2162688 / 496195456 (0.4359%)
+2026-12-15 18:54:53,020 | INFO | lora | step 0 val_loss=1.0471 (base model, adapter initialised to zero)
+2026-12-15 19:01:20,482 | INFO | lora | step 5/58 loss=0.2847 lr=1.96e-04 elapsed=387s
+2026-12-15 19:07:06,848 | INFO | lora | step 10/58 loss=0.3963 lr=1.86e-04 elapsed=734s
+2026-12-15 19:12:42,348 | INFO | lora | step 15/58 loss=0.3407 lr=1.69e-04 elapsed=1069s
+2026-12-15 19:18:10,440 | INFO | lora | step 20/58 loss=0.3455 lr=1.47e-04 elapsed=1397s
+2026-12-15 19:21:08,121 | INFO | lora | step 20 val_loss=0.5455
+2026-12-15 19:26:32,038 | INFO | lora | step 25/58 loss=0.5995 lr=1.21e-04 elapsed=1899s
+2026-12-15 19:32:15,624 | INFO | lora | step 30/58 loss=0.5218 lr=9.46e-05 elapsed=2243s
+2026-12-15 19:37:52,866 | INFO | lora | step 35/58 loss=0.1678 lr=6.81e-05 elapsed=2580s
+2026-12-15 19:43:23,262 | INFO | lora | step 40/58 loss=0.2392 lr=4.39e-05 elapsed=2910s
+2026-12-15 19:46:23,870 | INFO | lora | step 40 val_loss=0.5082
+2026-12-15 19:52:11,819 | INFO | lora | step 45/58 loss=0.2910 lr=2.38e-05 elapsed=3439s
+2026-12-15 19:59:12,325 | INFO | lora | step 50/58 loss=0.6335 lr=9.24e-06 elapsed=3859s
+2026-12-15 20:05:09,169 | INFO | lora | step 55/58 loss=0.4104 lr=1.32e-06 elapsed=4216s
+2026-12-15 20:07:42,650 | INFO | lora | done: {'smoke_test': False, 'base_model': 'Qwen/Qwen2.5-0.5B-Instruct', 'method': 'LoRA (fp32, CPU)', 'lora_r': 16, 'lora_alpha': 32, 'lora_dropout': 0.05, 'target_modules': ['q_proj', 'k_proj', 'v_proj', 'o_proj'], 'quantization': None, 'learning_rate': 0.0002, 'batch_size': 1, 'gradient_accumulation_steps': 8, 'effective_batch_size': 8, 'epochs': 1, 'max_seq_len': 1280, 'optimizer_steps': 57, 'train_examples': 458, 'val_examples': 62, 'dropped_over_length': (0, 0), 'trainable_params': 2162688, 'total_params': 496195456, 'trainable_pct': 0.43585405183557346, 'train_seconds': 4368.7, 'initial_val_loss': 1.0470627454980728, 'final_val_loss': 0.5081824349509853, 'final_train_loss': 0.2537388775963336, 'peak_gpu_mem_gb': None, 'hardware': {'platform': 'Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39', 'python': '3.13.18', 'cpu_count': 4, 'torch': '2.15.0+cu132', 'cuda_available': False}, 'adapter_dir': 'results/phase3/adapter'}

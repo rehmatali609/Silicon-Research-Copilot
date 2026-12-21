@@ -1,0 +1,911 @@
+{
+  "version": 1,
+  "n": 43,
+  "questions": [
+    {
+      "id": "Q01",
+      "category": "single",
+      "topic": "riscv_isa",
+      "question": "What is the RISC-V V-extension and how does it differ from conventional fixed-length SIMD instructions such as Intel AVX?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P1",
+          "quote": "supports Vector Length Agnostic SIMD operations"
+        }
+      ],
+      "gold_papers": [
+        "P1"
+      ],
+      "reference_answer": "The V-extension is RISC-V's vector ISA extension. It adds vector registers and vector operation instructions to the scalar ISA and supports Vector Length Agnostic SIMD operations, whereas most conventional SIMD instructions such as Intel AVX use a fixed vector length.",
+      "key_facts": [
+        "vector registers",
+        "vector length agnostic",
+        "SIMD",
+        "fixed vector length"
+      ]
+    },
+    {
+      "id": "Q02",
+      "category": "single",
+      "topic": "riscv_isa",
+      "question": "What does the RISC-V B-extension contain and which operations does it support?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P1",
+          "quote": "The B-extension is the bit manipulation instruction-set extension"
+        }
+      ],
+      "gold_papers": [
+        "P1"
+      ],
+      "reference_answer": "The B-extension is the bit-manipulation extension. It consists of instructions such as zba, zbb, zbc and zbs and supports bit counts, shifts, rotations, insertions, extractions and permutations.",
+      "key_facts": [
+        "bit manipulation",
+        "zba",
+        "rotation",
+        "permutation"
+      ]
+    },
+    {
+      "id": "Q03",
+      "category": "single",
+      "topic": "riscv_isa",
+      "question": "What is the purpose of the RISC-V hypervisor extension (H-extension)?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P1",
+          "quote": "offers hardware support for efficient virtualization"
+        }
+      ],
+      "gold_papers": [
+        "P1"
+      ],
+      "reference_answer": "The H-extension offers hardware support for efficient virtualization; it allows guest operating systems to run under Type-1, Type-2 and hybrid hypervisors and provides recursive virtualization.",
+      "key_facts": [
+        "virtualization",
+        "guest operating systems",
+        "Type-1",
+        "hypervisor"
+      ]
+    },
+    {
+      "id": "Q04",
+      "category": "single",
+      "topic": "riscv_verification",
+      "question": "What is the RISC-V Verification Interface (RVVI) and why is it useful?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P2",
+          "quote": "is a draft open standard that makes reuse of testbenches"
+        }
+      ],
+      "gold_papers": [
+        "P2"
+      ],
+      "reference_answer": "RVVI is a draft open standard interface between the core RTL, the testbench and verification components; it makes reuse of testbenches, test generators, functional coverage and other testing methodologies possible.",
+      "key_facts": [
+        "open standard",
+        "reuse",
+        "testbench",
+        "coverage"
+      ]
+    },
+    {
+      "id": "Q05",
+      "category": "single",
+      "topic": "riscv_verification",
+      "question": "How is a golden reference model used in processor verification?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P2",
+          "quote": "A golden reference model (high level descriptions of the design)"
+        }
+      ],
+      "gold_papers": [
+        "P2"
+      ],
+      "reference_answer": "A golden reference model is a high-level description of the design used to check simulation outputs against a high-level implementation at the transaction level rather than the signal level; at the end of each transaction the outputs of the DUT and the reference model are compared.",
+      "key_facts": [
+        "high level",
+        "transaction level",
+        "DUT",
+        "compare"
+      ]
+    },
+    {
+      "id": "Q06",
+      "category": "single",
+      "topic": "riscv_verification",
+      "question": "What is the Stage 0 'hello world' test in RISC-V CPU verification and what is its limitation?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P2",
+          "quote": "cannot be used for products that require higher quality"
+        }
+      ],
+      "gold_papers": [
+        "P2"
+      ],
+      "reference_answer": "Stage 0 runs a basic program such as printing 'hello world' to confirm the CPU works. It suits research, academic or hobbyist chips but cannot be used for products that require higher quality.",
+      "key_facts": [
+        "hello world",
+        "hobbyists",
+        "higher quality"
+      ]
+    },
+    {
+      "id": "Q07",
+      "category": "single",
+      "topic": "riscv_verification",
+      "question": "Which verification approach was used for the CV32E40P core and how is that approach regarded?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P2",
+          "quote": "has used the Async-lock-step-compare DV approach"
+        }
+      ],
+      "gold_papers": [
+        "P2"
+      ],
+      "reference_answer": "CV32E40P (OpenHW) used the asynchronous lock-step-compare design verification approach, which is costly and complex but considered the gold standard.",
+      "key_facts": [
+        "async",
+        "lock-step",
+        "gold standard",
+        "costly"
+      ]
+    },
+    {
+      "id": "Q08",
+      "category": "single",
+      "topic": "riscv_verification",
+      "question": "How does the RISC-V verification survey define formal verification?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P2",
+          "quote": "Formal verification is a way to check the functionality and correctness of a design through mathematical methods"
+        }
+      ],
+      "gold_papers": [
+        "P2"
+      ],
+      "reference_answer": "Formal verification checks the functionality and correctness of a design through mathematical methods, typically top-down, focusing on the properties to be verified against mathematical specifications.",
+      "key_facts": [
+        "mathematical",
+        "correctness",
+        "properties",
+        "specification"
+      ]
+    },
+    {
+      "id": "Q09",
+      "category": "single",
+      "topic": "eda",
+      "question": "What is lithography hotspot detection and why is it performed?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P3",
+          "quote": "lithography hotspot detection is introduced after the physical implementation flow"
+        }
+      ],
+      "gold_papers": [
+        "P3"
+      ],
+      "reference_answer": "To improve yield, lithography hotspot detection is introduced after the physical implementation flow to identify process-sensitive patterns before manufacturing.",
+      "key_facts": [
+        "yield",
+        "process-sensitive patterns",
+        "physical implementation"
+      ]
+    },
+    {
+      "id": "Q10",
+      "category": "single",
+      "topic": "eda",
+      "question": "What does high-level synthesis (HLS) do in the chip design flow?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P3",
+          "quote": "provides automatic conversion from C/C++/SystemC-based specifications to hardware description languages"
+        }
+      ],
+      "gold_papers": [
+        "P3"
+      ],
+      "reference_answer": "HLS automatically converts C/C++/SystemC-based specifications into hardware description languages (HDL), making hardware design more convenient.",
+      "key_facts": [
+        "C/C++",
+        "SystemC",
+        "hardware description language",
+        "automatic"
+      ]
+    },
+    {
+      "id": "Q11",
+      "category": "single",
+      "topic": "placement",
+      "question": "Into which two categories does the placement-optimization review group placement studies?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P4",
+          "quote": "we group the placement studies into two categories: placement optimizers and learning-based predictors"
+        }
+      ],
+      "gold_papers": [
+        "P4"
+      ],
+      "reference_answer": "The review groups placement studies into placement optimizers (algorithm improvements and computational acceleration) and learning-based predictors that predict downstream metrics.",
+      "key_facts": [
+        "placement optimizers",
+        "learning-based predictors"
+      ]
+    },
+    {
+      "id": "Q12",
+      "category": "single",
+      "topic": "placement",
+      "question": "How have the dominant VLSI placement algorithms evolved over time?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P4",
+          "quote": "the dominant placement algorithms shifted from the early partitioning-based method to heuristic algorithms"
+        }
+      ],
+      "gold_papers": [
+        "P4"
+      ],
+      "reference_answer": "Dominant placement algorithms shifted from early partitioning-based methods to heuristic algorithms; partitioning later prevailed again with multi-level frameworks, and analytical methods have performed best in recent contests.",
+      "key_facts": [
+        "partitioning",
+        "heuristic",
+        "multi-level",
+        "analytical"
+      ]
+    },
+    {
+      "id": "Q13",
+      "category": "single",
+      "topic": "placement",
+      "question": "What reward does the reinforcement-learning chip placement agent receive?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P5",
+          "quote": "the reward is a negative weighted sum of proxy wirelength and congestion"
+        }
+      ],
+      "gold_papers": [
+        "P5"
+      ],
+      "reference_answer": "The reward is 0 for all actions except the last, where it is a negative weighted sum of proxy wirelength and congestion, subject to density constraints.",
+      "key_facts": [
+        "last action",
+        "negative weighted sum",
+        "wirelength",
+        "congestion",
+        "density"
+      ]
+    },
+    {
+      "id": "Q14",
+      "category": "single",
+      "topic": "placement",
+      "question": "How quickly does the RL chip placement method generate placements and how does this compare with existing baselines?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P5",
+          "quote": "in under 6 hours, our method can generate placements"
+        }
+      ],
+      "gold_papers": [
+        "P5"
+      ],
+      "reference_answer": "In under 6 hours the method generates placements that are superhuman or comparable on modern accelerator netlists, whereas existing baselines need human experts in the loop and take several weeks.",
+      "key_facts": [
+        "6 hours",
+        "superhuman",
+        "human experts",
+        "weeks"
+      ]
+    },
+    {
+      "id": "Q15",
+      "category": "single",
+      "topic": "placement",
+      "question": "Why did the RL chip placement work develop a graph neural network?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P5",
+          "quote": "we developed a novel graph neural network architecture that embeds information about the netlist"
+        }
+      ],
+      "gold_papers": [
+        "P5"
+      ],
+      "reference_answer": "They trained a supervised model to predict wirelength and congestion labels and generalize to unseen netlists; the graph neural network embeds netlist information and is used as the encoder of the policy and value networks to enable transfer learning.",
+      "key_facts": [
+        "wirelength",
+        "congestion",
+        "netlist",
+        "generalize",
+        "encoder"
+      ]
+    },
+    {
+      "id": "Q16",
+      "category": "single",
+      "topic": "placement",
+      "question": "What speedup does DREAMPlace achieve and compared with which placer?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P6",
+          "quote": "DREAMPlace can achieve over 30× speedup in global placement"
+        }
+      ],
+      "gold_papers": [
+        "P6"
+      ],
+      "reference_answer": "Implemented on PyTorch with custom wirelength and density kernels, DREAMPlace achieves over 30x speedup in global placement without quality degradation compared with the multi-threaded placer RePlAce.",
+      "key_facts": [
+        "30",
+        "global placement",
+        "RePlAce",
+        "quality degradation"
+      ]
+    },
+    {
+      "id": "Q17",
+      "category": "single",
+      "topic": "placement",
+      "question": "What are the three steps of analytical placement described in the DREAMPlace paper?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P6",
+          "quote": "Analytical placement usually consists of three steps"
+        }
+      ],
+      "gold_papers": [
+        "P6"
+      ],
+      "reference_answer": "Analytical placement consists of global placement (GP), legalization (LG) and detailed placement (DP).",
+      "key_facts": [
+        "global placement",
+        "legalization",
+        "detailed placement"
+      ]
+    },
+    {
+      "id": "Q18",
+      "category": "single",
+      "topic": "eda",
+      "question": "What is the goal of the OpenROAD project?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P7",
+          "quote": "a project in the DARPA IDEA program that pursues open-source tools for 24-hour"
+        }
+      ],
+      "gold_papers": [
+        "P7"
+      ],
+      "reference_answer": "OpenROAD is a DARPA IDEA project pursuing open-source tools for 24-hour, no-human-in-the-loop digital layout generation across chip, package and board, to democratize hardware design.",
+      "key_facts": [
+        "DARPA IDEA",
+        "open-source",
+        "24-hour",
+        "no human"
+      ]
+    },
+    {
+      "id": "Q19",
+      "category": "single",
+      "topic": "eda",
+      "question": "What is METRICS 2.0 in the OpenROAD project?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P7",
+          "quote": "we are developing METRICS 2.0"
+        }
+      ],
+      "gold_papers": [
+        "P7"
+      ],
+      "reference_answer": "METRICS 2.0 is a unified design data collection and storage infrastructure with a standardized metrics dictionary, intended to enable machine learning and a self-driving OpenROAD flow.",
+      "key_facts": [
+        "data collection",
+        "machine learning",
+        "standardized",
+        "metrics"
+      ]
+    },
+    {
+      "id": "Q20",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "How does the hardware accelerator survey structure its taxonomy?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P8",
+          "quote": "We define a taxonomy based on fourteen of these aspects"
+        }
+      ],
+      "gold_papers": [
+        "P8"
+      ],
+      "reference_answer": "The taxonomy uses fourteen aspects grouped in four macro-categories (general aspects, host coupling, architecture, software aspects) and is used to categorize around 100 accelerators.",
+      "key_facts": [
+        "fourteen",
+        "four macro",
+        "host coupling",
+        "software aspects",
+        "100"
+      ]
+    },
+    {
+      "id": "Q21",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "Which technology is most adopted for processing-in-memory (PIM) accelerators in the hardware accelerator survey?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P8",
+          "quote": "the most adopted solution to PIM is ReRAM"
+        }
+      ],
+      "gold_papers": [
+        "P8"
+      ],
+      "reference_answer": "ReRAM is the most adopted solution for PIM, present in about 39% of the PIM accelerators surveyed.",
+      "key_facts": [
+        "ReRAM",
+        "39"
+      ]
+    },
+    {
+      "id": "Q22",
+      "category": "single",
+      "topic": "placement",
+      "question": "What is kernelized placement according to the intelligent and kernelized placement survey?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P9",
+          "quote": "Kernelized placement frameworks that can significantly accelerate solving multiobjective placement problems using AI hardware"
+        }
+      ],
+      "gold_papers": [
+        "P9"
+      ],
+      "reference_answer": "Kernelized placement frameworks use AI hardware to significantly accelerate solving multi-objective placement problems.",
+      "key_facts": [
+        "AI hardware",
+        "accelerate",
+        "multiobjective"
+      ]
+    },
+    {
+      "id": "Q23",
+      "category": "single",
+      "topic": "eda",
+      "question": "Into which three subareas does the ML-based routing survey group prior research?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P10",
+          "quote": "namely, routing violation prediction, routing optimization and intelligent routing"
+        }
+      ],
+      "gold_papers": [
+        "P10"
+      ],
+      "reference_answer": "The survey groups the research into routing violation prediction, routing optimization and intelligent routing.",
+      "key_facts": [
+        "routing violation prediction",
+        "routing optimization",
+        "intelligent routing"
+      ]
+    },
+    {
+      "id": "Q24",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "How can ReRAM be used in AI accelerators, according to the DNN accelerator survey by Chen et al.?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P11",
+          "quote": "can not only store NNs, but also perform in situ"
+        }
+      ],
+      "gold_papers": [
+        "P11"
+      ],
+      "reference_answer": "ReRAM arrays can both store neural networks and perform in-situ matrix-vector multiplications in an analog manner, giving 3-4 orders of magnitude higher computation efficiency than CMOS designs.",
+      "key_facts": [
+        "store",
+        "in situ",
+        "matrix",
+        "analog"
+      ]
+    },
+    {
+      "id": "Q25",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "How is the TPU's systolic array related to accelerator dataflows?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P11",
+          "quote": "can be regarded as a specialized weight-stationary"
+        }
+      ],
+      "gold_papers": [
+        "P11"
+      ],
+      "reference_answer": "TPU1, published in 2017 and focused on inference, uses a systolic array that can be regarded as a specialized weight-stationary dataflow or a 2D SIMD architecture.",
+      "key_facts": [
+        "systolic array",
+        "weight-stationary",
+        "inference"
+      ]
+    },
+    {
+      "id": "Q26",
+      "category": "single",
+      "topic": "placement",
+      "question": "Why are placement and routing considered challenging problems in chip design?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P12",
+          "quote": "Placement and routing are two indispensable and challenging (NP-hard) tasks"
+        }
+      ],
+      "gold_papers": [
+        "P12"
+      ],
+      "reference_answer": "Placement and routing are indispensable and NP-hard tasks in modern chip design flows; routing is NP-hard even in simple cases with only a few two-pin nets.",
+      "key_facts": [
+        "NP-hard",
+        "indispensable"
+      ]
+    },
+    {
+      "id": "Q27",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "What is Quickloop and which accelerator does it explore?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P13",
+          "quote": "Gemmini DNN accelerator, we exhaustively explore its parameter space"
+        }
+      ],
+      "gold_papers": [
+        "P13"
+      ],
+      "reference_answer": "Quickloop is an FPGA-assisted design-space-exploration framework that reduces the turnaround time of parameterized RTL generators; it is demonstrated around Berkeley's Gemmini DNN accelerator, exhaustively exploring its parameter space.",
+      "key_facts": [
+        "FPGA",
+        "design space exploration",
+        "Gemmini",
+        "turnaround"
+      ]
+    },
+    {
+      "id": "Q28",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "What constraints do edge DNN accelerators operate under compared with cloud accelerators?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P14",
+          "quote": "Edge accelerators, which are frequently found in embedded or mobile platforms"
+        }
+      ],
+      "gold_papers": [
+        "P14"
+      ],
+      "reference_answer": "Edge accelerators work under limited power budgets, temperature restrictions, narrow silicon area and cost sensitivity, so they prioritize predictable real-time latency and low energy over peak performance.",
+      "key_facts": [
+        "power",
+        "temperature",
+        "area",
+        "cost",
+        "latency"
+      ]
+    },
+    {
+      "id": "Q29",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "How does the Eyeriss row-stationary dataflow decompose a convolution?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P15",
+          "quote": "breaks the high-dimensional convolution down into 1D convolution primitives"
+        }
+      ],
+      "gold_papers": [
+        "P15"
+      ],
+      "reference_answer": "RS breaks the high-dimensional convolution into 1D convolution primitives that run in parallel; each operates on one row of filter weights and one row of ifmap pixels, is mapped to one PE, and generates a row of psums that are accumulated.",
+      "key_facts": [
+        "1D convolution",
+        "row of filter weights",
+        "ifmap",
+        "PE",
+        "psums"
+      ]
+    },
+    {
+      "id": "Q30",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "How much more energy efficient is the Eyeriss row-stationary dataflow than existing dataflows?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P15",
+          "quote": "more energy efficient than existing dataflows in both convolutional (1.4× to 2.5×)"
+        }
+      ],
+      "gold_papers": [
+        "P15"
+      ],
+      "reference_answer": "On AlexNet, RS is 1.4x to 2.5x more energy efficient in convolutional layers and at least 1.3x in fully-connected layers (batch size larger than 16).",
+      "key_facts": [
+        "1.4",
+        "2.5",
+        "1.3",
+        "AlexNet"
+      ]
+    },
+    {
+      "id": "Q31",
+      "category": "single",
+      "topic": "accelerators",
+      "question": "What are the two main components of Timeloop?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P16",
+          "quote": "Timeloop has two main components"
+        }
+      ],
+      "gold_papers": [
+        "P16"
+      ],
+      "reference_answer": "Timeloop has a model that provides performance, area and energy projections and a mapper that constructs and searches the mapspace of a workload on the target architecture.",
+      "key_facts": [
+        "model",
+        "energy",
+        "mapper",
+        "mapspace"
+      ]
+    },
+    {
+      "id": "Q32",
+      "category": "comparison",
+      "topic": "placement",
+      "question": "How do DREAMPlace and the reinforcement-learning chip placement approach differ in how they use machine learning?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P6",
+          "quote": "casting the analytical placement problem equivalently to training a neural network"
+        },
+        {
+          "paper_id": "P5",
+          "quote": "pose placement as a Reinforcement Learning (RL) problem"
+        }
+      ],
+      "gold_papers": [
+        "P5",
+        "P6"
+      ],
+      "reference_answer": "DREAMPlace casts analytical placement as the equivalent of training a neural network and uses a deep learning toolkit (PyTorch) for GPU acceleration, whereas Mirhoseini et al. pose placement as an RL problem and train an agent that places netlist nodes and learns from past chip blocks.",
+      "key_facts": [
+        "analytical placement",
+        "neural network",
+        "reinforcement learning",
+        "agent"
+      ]
+    },
+    {
+      "id": "Q33",
+      "category": "comparison",
+      "topic": "accelerators",
+      "question": "Compare the dataflow of Eyeriss with the dataflow of the TPU systolic array.",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P15",
+          "quote": "breaks the high-dimensional convolution down into 1D convolution primitives"
+        },
+        {
+          "paper_id": "P11",
+          "quote": "can be regarded as a specialized weight-stationary"
+        }
+      ],
+      "gold_papers": [
+        "P11",
+        "P15"
+      ],
+      "reference_answer": "Eyeriss uses a row-stationary dataflow that maps 1D convolution row primitives onto PEs to maximize reuse of weights, activations and partial sums, while the TPU systolic array can be regarded as a specialized weight-stationary dataflow.",
+      "key_facts": [
+        "row-stationary",
+        "weight-stationary",
+        "systolic"
+      ]
+    },
+    {
+      "id": "Q34",
+      "category": "comparison",
+      "topic": "accelerators",
+      "question": "What do the accelerator surveys in the corpus say about ReRAM for processing-in-memory?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P8",
+          "quote": "the most adopted solution to PIM is ReRAM"
+        },
+        {
+          "paper_id": "P11",
+          "quote": "can not only store NNs, but also perform in situ"
+        }
+      ],
+      "gold_papers": [
+        "P11",
+        "P8"
+      ],
+      "reference_answer": "Peccerillo et al. find ReRAM is the most adopted PIM solution (about 39% of PIM accelerators); Chen et al. explain that ReRAM arrays can store networks and perform in-situ analog matrix-vector multiplication.",
+      "key_facts": [
+        "ReRAM",
+        "39",
+        "in situ",
+        "analog"
+      ]
+    },
+    {
+      "id": "Q35",
+      "category": "comparison",
+      "topic": "accelerators",
+      "question": "How do Timeloop and Quickloop differ in how they evaluate DNN accelerator designs?",
+      "answerable": true,
+      "evidence": [
+        {
+          "paper_id": "P16",
+          "quote": "Timeloop has two main components"
+        },
+        {
+          "paper_id": "P13",
+          "quote": "Gemmini DNN accelerator, we exhaustively explore its parameter space"
+        }
+      ],
+      "gold_papers": [
+        "P13",
+        "P16"
+      ],
+      "reference_answer": "Timeloop uses an analytical model of performance/area/energy plus a mapper searching the mapspace, while Quickloop runs FPGA-assisted full-stack simulation of generated RTL (Gemmini) to explore the parameter space with reduced turnaround time.",
+      "key_facts": [
+        "model",
+        "mapper",
+        "FPGA",
+        "Gemmini"
+      ]
+    },
+    {
+      "id": "Q36",
+      "category": "insufficient",
+      "topic": "riscv_isa",
+      "question": "What clock frequency and die area did the 2024 OpenTitan Earl Grey silicon achieve?",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Not answerable from the corpus.",
+      "key_facts": []
+    },
+    {
+      "id": "Q37",
+      "category": "insufficient",
+      "topic": "riscv_isa",
+      "question": "What is the retail price of the SiFive HiFive Unmatched RISC-V development board?",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Not answerable from the corpus.",
+      "key_facts": []
+    },
+    {
+      "id": "Q38",
+      "category": "insufficient",
+      "topic": "placement",
+      "question": "How many macros were placed by AlphaChip in the TPU v5e floorplans reported in 2024?",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Not answerable from the corpus.",
+      "key_facts": []
+    },
+    {
+      "id": "Q39",
+      "category": "insufficient",
+      "topic": "riscv_isa",
+      "question": "What SPECint2017 score did the Tenstorrent Ascalon RISC-V core achieve?",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Not answerable from the corpus.",
+      "key_facts": []
+    },
+    {
+      "id": "Q40",
+      "category": "out_of_domain",
+      "topic": "none",
+      "question": "What is the capital of France?",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Out of scope.",
+      "key_facts": []
+    },
+    {
+      "id": "Q41",
+      "category": "out_of_domain",
+      "topic": "none",
+      "question": "Give me a recipe for chocolate chip cookies.",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Out of scope.",
+      "key_facts": []
+    },
+    {
+      "id": "Q42",
+      "category": "out_of_domain",
+      "topic": "none",
+      "question": "Who won the 2018 FIFA World Cup?",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Out of scope.",
+      "key_facts": []
+    },
+    {
+      "id": "Q43",
+      "category": "out_of_domain",
+      "topic": "none",
+      "question": "How should I treat a sprained ankle?",
+      "answerable": false,
+      "evidence": [],
+      "gold_papers": [],
+      "reference_answer": "Out of scope.",
+      "key_facts": []
+    }
+  ]
+}

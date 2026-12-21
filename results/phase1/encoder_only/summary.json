@@ -1,0 +1,41 @@
+{
+  "variant": "encoder_only",
+  "smoke_test": false,
+  "task": "topic_classification",
+  "model_config": {
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 512,
+    "dropout": 0.1,
+    "max_seq_len": 128
+  },
+  "dataset": {
+    "source": "paragraphs from the 16 indexed research PDFs (reference lists removed)",
+    "train_examples": 1520,
+    "val_examples": 268,
+    "vocab_size": 5497
+  },
+  "objective": "cross-entropy over 5 topic classes (<cls> pooling)",
+  "optimizer": "AdamW",
+  "lr": 0.0005,
+  "weight_decay": 0.01,
+  "batch_size": 32,
+  "epochs": 12,
+  "steps": 576,
+  "parameters": 1101061,
+  "train_seconds": 93.8,
+  "final_train_loss": 0.015505661246807951,
+  "final_val": {
+    "loss": 0.38380600845635826,
+    "accuracy": 0.9104477611940298
+  },
+  "best_val_loss": 0.3209452692474892,
+  "hardware": {
+    "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "cpu_count": 4,
+    "torch": "2.15.0+cu132",
+    "cuda_available": false
+  }
+}

@@ -1,0 +1,217 @@
+# Bibliographic metadata of the research corpus.
+# Metadata was transcribed from the first page / PDF metadata of each supplied file.
+# evidence_type: full_text | abstract_only
+# status: supplied | not_supplied   (not_supplied records are never indexed)
+#
+# De-duplication of uploads (checked by title, page count and MD5):
+#   electronics-12-00337.pdf            == P4 (identical MD5)
+#   s10836-025-06169-3.pdf              == P2 (identical MD5)
+#   eScholarship UC item 45w5c5kw.pdf   == P2 (author copy with cover page)
+#   1-s2.0-S1383762122001138-main.pdf   == P8 (same article, re-download)
+#   2102.03357v2.pdf                    == arXiv version of P3 (journal version kept)
+# Not domain corpus (used only as methodology references in the report):
+#   2407.11046v4.pdf (LoRA survey), s42256-023-00626-4.pdf (PEFT, Nat. Mach. Intell.),
+#   2509.10697v1.pdf (RAS survey), Shrey_Survey (1).pdf (RAG survey)
+# Out of domain, excluded: five energy / ergonomics / QCA papers in the ScienceDirect ZIP.
+papers:
+  - paper_id: P1
+    filename: RISC-V_Instruction_Set_Architecture_Extensions_A_Survey.pdf
+    title: "RISC-V Instruction Set Architecture Extensions: A Survey"
+    authors: [E. Cui, T. Li, Q. Wei]
+    venue: IEEE Access
+    volume: 11
+    pages: "24696-24711"
+    year: 2023
+    doi: 10.1109/ACCESS.2023.3246491
+    topic: riscv_isa
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P2
+    filename: "Survey of Verification of RISC‑V Processors.pdf"
+    title: "Survey of Verification of RISC-V Processors"
+    authors: [C. Tain, S. Patil, H. Al-Asaad]
+    venue: Journal of Electronic Testing
+    volume: 41
+    pages: "111-138"
+    year: 2025
+    doi: 10.1007/s10836-025-06169-3
+    topic: riscv_verification
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P3
+    filename: Machine Learning for Electronic Design Automation_a survey.pdf
+    title: "Machine Learning for Electronic Design Automation: A Survey"
+    authors: [G. Huang, J. Hu, Y. He, J. Liu, M. Ma, Z. Shen, J. Wu, Y. Xu, H. Zhang, K. Zhong, X. Ning, Y. Ma, H. Yang, B. Yu, H. Yang, Y. Wang]
+    venue: ACM Transactions on Design Automation of Electronic Systems
+    volume: 26
+    issue: 5
+    pages: "Art. 40, 1-46"
+    year: 2021
+    doi: 10.1145/3451179
+    topic: eda
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P4
+    filename: Progress of Placement Optimization for Accelerating VLSI Physical Design.pdf
+    title: "Progress of Placement Optimization for Accelerating VLSI Physical Design"
+    authors: [Y. Qiu, Y. Xing, X. Zheng, P. Gao, S. Cai, X. Xiong]
+    venue: Electronics
+    volume: 12
+    pages: "337"
+    year: 2023
+    doi: 10.3390/electronics12020337
+    topic: placement
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P5
+    filename: Chip Placement with Deep Reinforcement Learning.pdf
+    title: "Chip Placement with Deep Reinforcement Learning"
+    authors: [A. Mirhoseini, A. Goldie, M. Yazgan, J. Jiang, E. Songhori, S. Wang, Y.-J. Lee, E. Johnson, O. Pathak, S. Bae, A. Nazi, J. Pak, A. Tong, K. Srinivasa, W. Hang, E. Tuncer, A. Babu, Q. Le, J. Laudon, R. Ho, R. Carpenter, J. Dean]
+    venue: arXiv preprint arXiv:2004.10746
+    year: 2020
+    doi: null
+    topic: placement
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P6
+    filename: DREAMPlace-Deep Learning Toolkit-Enabled GPU Acceleration for Modern VLSI Placement.pdf
+    title: "DREAMPlace: Deep Learning Toolkit-Enabled GPU Acceleration for Modern VLSI Placement"
+    authors: [Y. Lin, S. Dhar, W. Li, H. Ren, B. Khailany, D. Z. Pan]
+    venue: Proc. 56th ACM/IEEE Design Automation Conference (DAC)
+    year: 2019
+    doi: 10.1145/3316781.3317803
+    topic: placement
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P7
+    filename: OpenROAD - Toward a Self-Driving, Open-Source Digital Layout Implementation Tool Chain.pdf
+    title: "OpenROAD: Toward a Self-Driving, Open-Source Digital Layout Implementation Tool Chain"
+    authors: [T. Ajayi, et al.]
+    venue: Proc. Government Microcircuit Applications and Critical Technology Conf. (GOMACTech)
+    year: 2019
+    doi: null
+    topic: eda
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P8
+    filename: A survey on hardware accelerators - Taxonomy, trends, challenges, and perspectives.pdf
+    title: "A survey on hardware accelerators: Taxonomy, trends, challenges, and perspectives"
+    authors: [B. Peccerillo, M. Mannino, A. Mondelli, S. Bartolini]
+    venue: Journal of Systems Architecture
+    volume: 129
+    pages: "102561"
+    year: 2022
+    doi: 10.1016/j.sysarc.2022.102561
+    topic: accelerators
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P9
+    filename: Hao2022_Intelligent_Kernelized_Placement.pdf
+    original_filename: 1-s2.0-S0167926022000530-main.pdf
+    title: "Intelligent and kernelized placement: A survey"
+    authors: [R. Hao, Y. Cai, Q. Zhou]
+    venue: Integration, the VLSI Journal
+    volume: 86
+    pages: "44-50"
+    year: 2022
+    doi: 10.1016/j.vlsi.2022.05.002
+    topic: placement
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P10
+    filename: Li2022_ML_Routing_Survey.pdf
+    original_filename: 1-s2.0-S0167926022000542-main.pdf
+    title: "A survey on machine learning-based routing for VLSI physical design"
+    authors: [L. Li, Y. Cai, Q. Zhou]
+    venue: Integration, the VLSI Journal
+    volume: 86
+    pages: "51-56"
+    year: 2022
+    doi: 10.1016/j.vlsi.2022.05.003
+    topic: eda
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P11
+    filename: Chen2020_DNN_Accelerator_Survey.pdf
+    original_filename: 1-s2.0-S2095809919306356-main.pdf
+    title: "A Survey of Accelerator Architectures for Deep Neural Networks"
+    authors: [Y. Chen, Y. Xie, L. Song, F. Chen, T. Tang]
+    venue: Engineering
+    volume: 6
+    pages: "264-274"
+    year: 2020
+    doi: 10.1016/j.eng.2020.01.007
+    topic: accelerators
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P12
+    filename: Yan2022_ML_Placement_Routing_Overview.pdf
+    original_filename: 2202.13564v1.pdf
+    title: "Towards Machine Learning for Placement and Routing in Chip Design: a Methodological Overview"
+    authors: [J. Yan, X. Lyu, R. Cheng, Y. Lin]
+    venue: arXiv preprint arXiv:2202.13564
+    year: 2022
+    doi: null
+    topic: placement
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P13
+    filename: Inayat2024_Quickloop_FPGA_DSE.pdf
+    original_filename: FPGA-assisted-Design-Space-Exploration-of-Parameteriz_2024_Journal-of-System.pdf (inside ScienceDirect_articles ZIP)
+    title: "FPGA-assisted Design Space Exploration of Parameterized AI Accelerators: A Quickloop Approach"
+    authors: [K. Inayat, F. Bin Muslim, T. Mahmood, J. Chung]
+    venue: Journal of Systems Architecture
+    volume: 155
+    pages: "103260"
+    year: 2024
+    doi: 10.1016/j.sysarc.2024.103260
+    topic: accelerators
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P14
+    filename: Vishwakarma2026_DNN_Accelerators_Dataflows.pdf
+    original_filename: "omputation and Complexity-Aware DNN"
+    title: "Computation and Complexity-Aware DNN Accelerators: Architectures, Dataflows, and Design Trade-Offs"
+    authors: [S. Vishwakarma, Z. Khan, J. J. Lehtomaki]
+    venue: IEEE Access
+    volume: 14
+    pages: "88851-88878"
+    year: 2026
+    doi: 10.1109/ACCESS.2026.3700058
+    topic: accelerators
+    evidence_type: full_text
+    status: supplied
+  # P15/P16 were originally listed as abstract-only records; the user supplied
+  # their full texts on 2026-12-15, so they are ingested as full text.
+  - paper_id: P15
+    filename: Chen2016_Eyeriss_ISCA.pdf
+    original_filename: 3007787.3001177.pdf
+    title: "Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks"
+    authors: [Y.-H. Chen, J. Emer, V. Sze]
+    venue: Proc. ACM/IEEE 43rd Annual International Symposium on Computer Architecture (ISCA)
+    pages: "367-379"
+    year: 2016
+    doi: 10.1109/ISCA.2016.40
+    topic: accelerators
+    evidence_type: full_text
+    status: supplied
+  - paper_id: P16
+    filename: Parashar2019_Timeloop_ISPASS.pdf
+    original_filename: 2019.timeloop.ispass.pdf
+    title: "Timeloop: A Systematic Approach to DNN Accelerator Evaluation"
+    authors: [A. Parashar, P. Raina, Y. S. Shao, Y.-H. Chen, V. A. Ying, A. Mukkara, R. Venkatesan, B. Khailany, S. W. Keckler, J. Emer]
+    venue: Proc. IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)
+    year: 2019
+    doi: null
+    topic: accelerators
+    evidence_type: full_text
+    status: supplied
+  # Template for an abstract-only record (the pipeline supports them; evidence is
+  # labelled "abstract" in citations). Put the text in data/documents/abstracts/<ID>.txt
+  # and set status: supplied.
+  # - paper_id: A1
+  #   filename: A1.txt
+  #   title: "..."
+  #   topic: accelerators
+  #   evidence_type: abstract_only
+  #   status: supplied

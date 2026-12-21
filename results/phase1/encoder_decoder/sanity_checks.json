@@ -1,0 +1,27 @@
+[
+  {
+    "input": "we run the same experiments as in section <unk> but with the fc layers of alexnet. fig. 14 shows the results of 6 dataflows under a pe array size of 1024. the results for other pe array sizes show the same trend. the batch size now starts f",
+    "reference_heading": "dataflow comparison in fc layers",
+    "generated_heading": "energy-efficient dataflow: row stationary"
+  },
+  {
+    "input": "traditional technologies present their challenges as well. in-sram computing is performed by <unk> two or more sram word-lines",
+    "reference_heading": "state-of-the-art solution: pim",
+    "generated_heading": "conclusion"
+  },
+  {
+    "input": "with respect to cache memories, local memories allow for a higher flexibility, since they can be managed according to the policies that most apply to the accelerated task, in both <unk> and <unk> cases. in particular, the first kind is the ",
+    "reference_heading": "architecture",
+    "generated_heading": "general aspects"
+  },
+  {
+    "input": "row-stationary dataflow <unk> by the architecture. this is done by using mapspace constraints described in section v-d. to understand mapspace constraints, we must first understand the structure of a mapping in timeloop.",
+    "reference_heading": "architecture specification",
+    "generated_heading": "introduction"
+  },
+  {
+    "input": "in this article, we mainly focus on <unk>. in particular, we summarize the recent advances in accelerator designs for deep neural networks (dnns) — that is, dnn accelerators. we discuss various architectures that support dnn executions in t",
+    "reference_heading": "introduction",
+    "generated_heading": "precision aware"
+  }
+]

@@ -1,0 +1,11 @@
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  71%|███████▏  | 142/199 [00:00<00:00, 1415.85it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1886.55it/s]
+2026-12-15 18:26:45,842 | INFO | sft_dataset | anchor pool: 1219 chunks (banned 95 benchmark-related chunks)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:05<26:05,  5.42s/it]Loading weights:  67%|██████▋   | 195/290 [00:05<00:01, 49.42it/s]Loading weights:  94%|█████████▍| 273/290 [00:07<00:00, 49.64it/s]Loading weights: 100%|██████████| 290/290 [00:07<00:00, 40.41it/s]
+2026-12-15 18:28:17,734 | INFO | sft_dataset | 50 examples
+2026-12-15 18:29:45,150 | INFO | sft_dataset | 100 examples
+2026-12-15 18:31:11,218 | INFO | sft_dataset | 150 examples
+2026-12-15 18:32:31,514 | INFO | sft_dataset | 200 examples
+2026-12-15 18:33:48,931 | INFO | sft_dataset | 250 examples
+2026-12-15 18:35:13,915 | INFO | sft_dataset | 300 examples
+2026-12-15 18:42:29,068 | INFO | sft_dataset | dataset: {'total': 520, 'train': 458, 'val': 62, 'by_kind': {'answerable': 330, 'multi_chunk': 80, 'insufficient': 70, 'out_of_domain': 40}, 'banned_benchmark_chunks': 95, 'question_generator': 'Qwen/Qwen2.5-0.5B-Instruct', 'leakage_checks': ['benchmark gold chunks and +/-1 neighbours never used as anchors', 'generated questions with cosine >= 0.85 to any benchmark question discarded', 'OOD training questions disjoint from benchmark OOD questions']}

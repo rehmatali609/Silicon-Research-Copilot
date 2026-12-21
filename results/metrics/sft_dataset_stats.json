@@ -1,0 +1,18 @@
+{
+  "total": 520,
+  "train": 458,
+  "val": 62,
+  "by_kind": {
+    "answerable": 330,
+    "multi_chunk": 80,
+    "insufficient": 70,
+    "out_of_domain": 40
+  },
+  "banned_benchmark_chunks": 95,
+  "question_generator": "Qwen/Qwen2.5-0.5B-Instruct",
+  "leakage_checks": [
+    "benchmark gold chunks and +/-1 neighbours never used as anchors",
+    "generated questions with cosine >= 0.85 to any benchmark question discarded",
+    "OOD training questions disjoint from benchmark OOD questions"
+  ]
+}

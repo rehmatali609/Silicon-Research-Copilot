@@ -1,0 +1,125 @@
+{
+  "encoder_only": {
+    "variant": "encoder_only",
+    "smoke_test": false,
+    "task": "topic_classification",
+    "model_config": {
+      "d_model": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "d_ff": 512,
+      "dropout": 0.1,
+      "max_seq_len": 128
+    },
+    "dataset": {
+      "source": "paragraphs from the 16 indexed research PDFs (reference lists removed)",
+      "train_examples": 1520,
+      "val_examples": 268,
+      "vocab_size": 5497
+    },
+    "objective": "cross-entropy over 5 topic classes (<cls> pooling)",
+    "optimizer": "AdamW",
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "epochs": 12,
+    "steps": 576,
+    "parameters": 1101061,
+    "train_seconds": 93.8,
+    "final_train_loss": 0.015505661246807951,
+    "final_val": {
+      "loss": 0.38380600845635826,
+      "accuracy": 0.9104477611940298
+    },
+    "best_val_loss": 0.3209452692474892,
+    "hardware": {
+      "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "cpu_count": 4,
+      "torch": "2.15.0+cu132",
+      "cuda_available": false
+    }
+  },
+  "decoder_only": {
+    "variant": "decoder_only",
+    "smoke_test": false,
+    "task": "next_token_lm",
+    "model_config": {
+      "d_model": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "d_ff": 512,
+      "dropout": 0.1,
+      "max_seq_len": 128
+    },
+    "dataset": {
+      "source": "paragraphs from the 16 indexed research PDFs (reference lists removed)",
+      "train_examples": 1147,
+      "val_examples": 192,
+      "vocab_size": 5497
+    },
+    "objective": "next-token cross-entropy (causal LM)",
+    "optimizer": "AdamW",
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "epochs": 30,
+    "steps": 1080,
+    "parameters": 1116800,
+    "train_seconds": 311.8,
+    "final_train_loss": 4.676455197587882,
+    "final_val": {
+      "loss": 5.008207003275554,
+      "perplexity": 149.63619826386886
+    },
+    "best_val_loss": 5.008207003275554,
+    "hardware": {
+      "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "cpu_count": 4,
+      "torch": "2.15.0+cu132",
+      "cuda_available": false
+    }
+  },
+  "encoder_decoder": {
+    "variant": "encoder_decoder",
+    "smoke_test": false,
+    "task": "section_title_generation",
+    "model_config": {
+      "d_model": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "d_ff": 512,
+      "dropout": 0.1,
+      "max_seq_len": 128,
+      "max_tgt_len": 32
+    },
+    "dataset": {
+      "source": "paragraphs from the 16 indexed research PDFs (reference lists removed)",
+      "train_examples": 1480,
+      "val_examples": 259,
+      "vocab_size": 5497
+    },
+    "objective": "token cross-entropy with teacher forcing",
+    "optimizer": "AdamW",
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "batch_size": 32,
+    "epochs": 30,
+    "steps": 1410,
+    "parameters": 1629824,
+    "train_seconds": 311.8,
+    "final_train_loss": 0.9163998668258254,
+    "final_val": {
+      "loss": 2.0229045405811323
+    },
+    "best_val_loss": 2.0171949389358286,
+    "hardware": {
+      "platform": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+      "python": "3.13.18",
+      "cpu_count": 4,
+      "torch": "2.15.0+cu132",
+      "cuda_available": false
+    }
+  }
+}

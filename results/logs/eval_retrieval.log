@@ -1,0 +1,18 @@
+2026-12-15 17:22:19,808 | INFO | eval_retrieval | chunk=900 mode=dense hit@4-ish: hit@3=0.400 hit@5=0.486 MRR=0.369
+2026-12-15 17:22:21,343 | INFO | eval_retrieval | chunk=900 mode=bm25 hit@4-ish: hit@3=0.686 hit@5=0.829 MRR=0.594
+2026-12-15 17:22:51,466 | INFO | eval_retrieval | chunk=900 mode=hybrid hit@4-ish: hit@3=0.514 hit@5=0.657 MRR=0.473
+2026-12-15 17:27:10,235 | INFO | eval_retrieval | chunk=500 mode=dense hit@3=0.457 MRR=0.324
+2026-12-15 17:27:34,720 | INFO | eval_retrieval | chunk=500 mode=bm25 hit@3=0.629 MRR=0.545
+2026-12-15 17:28:10,239 | INFO | eval_retrieval | chunk=500 mode=hybrid hit@3=0.571 MRR=0.470
+2026-12-15 17:30:58,554 | INFO | eval_retrieval | chunk=1400 mode=dense hit@3=0.457 MRR=0.362
+2026-12-15 17:31:39,507 | INFO | eval_retrieval | chunk=1400 mode=bm25 hit@3=0.743 MRR=0.662
+2026-12-15 17:32:02,122 | INFO | eval_retrieval | chunk=1400 mode=hybrid hit@3=0.657 MRR=0.574
+2026-12-15 20:23:07,187 | INFO | eval_retrieval | chunk=900 mode=dense hit@4-ish: hit@3=0.400 hit@5=0.486 MRR=0.369
+2026-12-15 20:23:08,268 | INFO | eval_retrieval | chunk=900 mode=bm25 hit@4-ish: hit@3=0.686 hit@5=0.829 MRR=0.594
+2026-12-15 20:23:09,427 | INFO | eval_retrieval | chunk=900 mode=hybrid hit@4-ish: hit@3=0.714 hit@5=0.829 MRR=0.606
+2026-12-15 20:24:04,263 | INFO | eval_retrieval | chunk=500 mode=dense hit@3=0.457 MRR=0.324
+2026-12-15 20:24:05,135 | INFO | eval_retrieval | chunk=500 mode=bm25 hit@3=0.629 MRR=0.545
+2026-12-15 20:24:06,055 | INFO | eval_retrieval | chunk=500 mode=hybrid hit@3=0.657 MRR=0.541
+2026-12-15 20:25:01,613 | INFO | eval_retrieval | chunk=1400 mode=dense hit@3=0.457 MRR=0.362
+2026-12-15 20:25:02,391 | INFO | eval_retrieval | chunk=1400 mode=bm25 hit@3=0.743 MRR=0.662
+2026-12-15 20:25:03,155 | INFO | eval_retrieval | chunk=1400 mode=hybrid hit@3=0.800 MRR=0.690

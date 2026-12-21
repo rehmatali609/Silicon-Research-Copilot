@@ -1,0 +1,59 @@
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2807.20it/s]
+2026-12-15 20:23:07,187 | INFO | eval_retrieval | chunk=900 mode=dense hit@4-ish: hit@3=0.400 hit@5=0.486 MRR=0.369
+2026-12-15 20:23:08,268 | INFO | eval_retrieval | chunk=900 mode=bm25 hit@4-ish: hit@3=0.686 hit@5=0.829 MRR=0.594
+2026-12-15 20:23:09,427 | INFO | eval_retrieval | chunk=900 mode=hybrid hit@4-ish: hit@3=0.714 hit@5=0.829 MRR=0.606
+2026-12-15 20:23:10,975 | INFO | ingest | P1: 16 pages, 190 blocks, 138 chunks, 25 sections
+2026-12-15 20:23:11,621 | INFO | ingest | P2: 28 pages, 368 blocks, 173 chunks, 44 sections
+2026-12-15 20:23:12,358 | INFO | ingest | P3: 46 pages, 513 blocks, 268 chunks, 40 sections
+2026-12-15 20:23:12,652 | INFO | ingest | P4: 23 pages, 157 blocks, 142 chunks, 15 sections
+2026-12-15 20:23:12,851 | INFO | ingest | P5: 15 pages, 215 blocks, 122 chunks, 21 sections
+2026-12-15 20:23:13,236 | INFO | ingest | P6: 6 pages, 175 blocks, 60 chunks, 15 sections
+2026-12-15 20:23:14,149 | INFO | ingest | P7: 6 pages, 64 blocks, 64 chunks, 21 sections
+2026-12-15 20:23:15,364 | INFO | ingest | P8: 51 pages, 1223 blocks, 464 chunks, 66 sections
+2026-12-15 20:23:15,537 | INFO | ingest | P9: 7 pages, 155 blocks, 70 chunks, 12 sections
+2026-12-15 20:23:15,662 | INFO | ingest | P10: 6 pages, 94 blocks, 68 chunks, 11 sections
+2026-12-15 20:23:15,861 | INFO | ingest | P11: 11 pages, 190 blocks, 102 chunks, 26 sections
+2026-12-15 20:23:16,026 | INFO | ingest | P12: 9 pages, 180 blocks, 80 chunks, 18 sections
+2026-12-15 20:23:16,426 | INFO | ingest | P13: 12 pages, 184 blocks, 119 chunks, 28 sections
+2026-12-15 20:23:17,403 | INFO | ingest | P14: 28 pages, 386 blocks, 238 chunks, 38 sections
+2026-12-15 20:23:17,921 | INFO | ingest | P15: 13 pages, 256 blocks, 132 chunks, 25 sections
+2026-12-15 20:23:18,250 | INFO | ingest | P16: 12 pages, 187 blocks, 127 chunks, 27 sections
+/home/user/Silicon_Research_Copilot/phase2_rag/embeddings/embedder.py:36: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  return self.model.get_sentence_embedding_dimension()
+2026-12-15 20:24:03,430 | INFO | build_index | Indexed 2367 chunks (dim=384) in 45.1s
+2026-12-15 20:24:04,263 | INFO | eval_retrieval | chunk=500 mode=dense hit@3=0.457 MRR=0.324
+2026-12-15 20:24:05,135 | INFO | eval_retrieval | chunk=500 mode=bm25 hit@3=0.629 MRR=0.545
+2026-12-15 20:24:06,055 | INFO | eval_retrieval | chunk=500 mode=hybrid hit@3=0.657 MRR=0.541
+2026-12-15 20:24:07,201 | INFO | ingest | P1: 16 pages, 190 blocks, 53 chunks, 25 sections
+2026-12-15 20:24:07,703 | INFO | ingest | P2: 28 pages, 368 blocks, 73 chunks, 44 sections
+2026-12-15 20:24:08,281 | INFO | ingest | P3: 46 pages, 513 blocks, 103 chunks, 40 sections
+2026-12-15 20:24:08,502 | INFO | ingest | P4: 23 pages, 157 blocks, 52 chunks, 15 sections
+2026-12-15 20:24:08,651 | INFO | ingest | P5: 15 pages, 215 blocks, 48 chunks, 21 sections
+2026-12-15 20:24:08,884 | INFO | ingest | P6: 6 pages, 175 blocks, 26 chunks, 15 sections
+2026-12-15 20:24:09,518 | INFO | ingest | P7: 6 pages, 64 blocks, 28 chunks, 21 sections
+2026-12-15 20:24:10,719 | INFO | ingest | P8: 51 pages, 1223 blocks, 185 chunks, 66 sections
+2026-12-15 20:24:10,893 | INFO | ingest | P9: 7 pages, 155 blocks, 26 chunks, 12 sections
+2026-12-15 20:24:11,264 | INFO | ingest | P10: 6 pages, 94 blocks, 27 chunks, 11 sections
+2026-12-15 20:24:11,461 | INFO | ingest | P11: 11 pages, 190 blocks, 45 chunks, 26 sections
+2026-12-15 20:24:11,640 | INFO | ingest | P12: 9 pages, 180 blocks, 34 chunks, 18 sections
+2026-12-15 20:24:12,051 | INFO | ingest | P13: 12 pages, 184 blocks, 52 chunks, 28 sections
+2026-12-15 20:24:13,008 | INFO | ingest | P14: 28 pages, 386 blocks, 93 chunks, 38 sections
+2026-12-15 20:24:13,464 | INFO | ingest | P15: 13 pages, 256 blocks, 51 chunks, 25 sections
+2026-12-15 20:24:13,756 | INFO | ingest | P16: 12 pages, 187 blocks, 50 chunks, 27 sections
+/home/user/Silicon_Research_Copilot/phase2_rag/embeddings/embedder.py:36: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  return self.model.get_sentence_embedding_dimension()
+2026-12-15 20:25:00,877 | INFO | build_index | Indexed 946 chunks (dim=384) in 47.1s
+2026-12-15 20:25:01,613 | INFO | eval_retrieval | chunk=1400 mode=dense hit@3=0.457 MRR=0.362
+2026-12-15 20:25:02,391 | INFO | eval_retrieval | chunk=1400 mode=bm25 hit@3=0.743 MRR=0.662
+2026-12-15 20:25:03,155 | INFO | eval_retrieval | chunk=1400 mode=hybrid hit@3=0.800 MRR=0.690
+ chunk_size   mode    hit@1    hit@3    hit@5   hit@10  paper_recall@5  section_hit@3      mrr
+        500   bm25 0.400000 0.628571 0.714286 0.828571        0.914286       0.714286 0.544592
+        500  dense 0.200000 0.457143 0.457143 0.714286        0.957143       0.600000 0.324195
+        500 hybrid 0.400000 0.657143 0.685714 0.828571        0.942857       0.714286 0.541100
+        900   bm25 0.428571 0.685714 0.828571 0.885714        0.957143       0.771429 0.593605
+        900  dense 0.257143 0.400000 0.485714 0.685714        0.942857       0.657143 0.368753
+        900 hybrid 0.428571 0.714286 0.828571 0.914286        0.985714       0.800000 0.605635
+       1400   bm25 0.514286 0.742857 0.885714 0.971429        0.985714       0.800000 0.662222
+       1400  dense 0.200000 0.457143 0.571429 0.742857        0.971429       0.542857 0.362143
+       1400 hybrid 0.542857 0.800000 0.857143 0.971429        0.985714       0.857143 0.689875

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+# copyrighted papers are not redistributed - copy them locally (see data/documents/README.md)
+data/documents/pdfs/*.pdf
+# large / regenerable artefacts
+data/processed/index/
+data/processed/ablation/
+results/phase1/*/model.pt
+results/phase1/*_smoke/
+results/phase3/adapter_smoke/
+hf_cache/

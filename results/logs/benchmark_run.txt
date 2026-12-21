@@ -1,0 +1,211 @@
+Could not reach the Hub (Cannot reach https://huggingface.co/api/models/BAAI/bge-small-en-v1.5: offline mode is enabled. To disable it, please unset the `HF_HUB_OFFLINE` environment variable.). Using cached commit hash for 'BAAI/bge-small-en-v1.5'.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  54%|█████▍    | 107/199 [00:00<00:00, 1062.63it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1599.39it/s]
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:05<27:21,  5.68s/it]Loading weights:  68%|██████▊   | 196/290 [00:05<00:01, 47.15it/s]Loading weights:  90%|█████████ | 262/290 [00:07<00:00, 49.32it/s]Loading weights: 100%|██████████| 290/290 [00:07<00:00, 39.06it/s]
+2026-12-15 20:08:09,250 | INFO | benchmark | C1 Q01 status=no_rag 8.7s
+2026-12-15 20:08:19,539 | INFO | benchmark | C1 Q02 status=no_rag 10.3s
+2026-12-15 20:08:28,728 | INFO | benchmark | C1 Q03 status=no_rag 9.2s
+2026-12-15 20:08:39,012 | INFO | benchmark | C1 Q04 status=no_rag 10.3s
+2026-12-15 20:08:44,091 | INFO | benchmark | C1 Q05 status=no_rag 5.1s
+2026-12-15 20:08:54,644 | INFO | benchmark | C1 Q06 status=no_rag 10.6s
+2026-12-15 20:09:00,063 | INFO | benchmark | C1 Q07 status=no_rag 5.4s
+2026-12-15 20:09:06,529 | INFO | benchmark | C1 Q08 status=no_rag 6.5s
+2026-12-15 20:09:14,145 | INFO | benchmark | C1 Q09 status=no_rag 7.6s
+2026-12-15 20:09:21,311 | INFO | benchmark | C1 Q10 status=no_rag 7.2s
+2026-12-15 20:09:24,812 | INFO | benchmark | C1 Q11 status=no_rag 3.5s
+2026-12-15 20:09:36,139 | INFO | benchmark | C1 Q12 status=no_rag 11.3s
+2026-12-15 20:09:43,628 | INFO | benchmark | C1 Q13 status=no_rag 7.5s
+2026-12-15 20:09:54,350 | INFO | benchmark | C1 Q14 status=no_rag 10.7s
+2026-12-15 20:09:59,989 | INFO | benchmark | C1 Q15 status=no_rag 5.6s
+2026-12-15 20:10:06,276 | INFO | benchmark | C1 Q16 status=no_rag 6.3s
+2026-12-15 20:10:15,448 | INFO | benchmark | C1 Q17 status=no_rag 9.2s
+2026-12-15 20:10:21,147 | INFO | benchmark | C1 Q18 status=no_rag 5.7s
+2026-12-15 20:10:27,183 | INFO | benchmark | C1 Q19 status=no_rag 6.0s
+2026-12-15 20:10:30,266 | INFO | benchmark | C1 Q20 status=no_rag 3.1s
+2026-12-15 20:10:36,364 | INFO | benchmark | C1 Q21 status=no_rag 6.1s
+2026-12-15 20:10:43,072 | INFO | benchmark | C1 Q22 status=no_rag 6.7s
+2026-12-15 20:10:48,441 | INFO | benchmark | C1 Q23 status=no_rag 5.4s
+2026-12-15 20:10:55,577 | INFO | benchmark | C1 Q24 status=no_rag 7.1s
+2026-12-15 20:11:02,806 | INFO | benchmark | C1 Q25 status=no_rag 7.2s
+2026-12-15 20:11:13,830 | INFO | benchmark | C1 Q26 status=no_rag 11.0s
+2026-12-15 20:11:18,323 | INFO | benchmark | C1 Q27 status=no_rag 4.5s
+2026-12-15 20:11:25,875 | INFO | benchmark | C1 Q28 status=no_rag 7.6s
+2026-12-15 20:11:37,160 | INFO | benchmark | C1 Q29 status=no_rag 11.3s
+2026-12-15 20:11:47,356 | INFO | benchmark | C1 Q30 status=no_rag 10.2s
+2026-12-15 20:11:52,086 | INFO | benchmark | C1 Q31 status=no_rag 4.7s
+2026-12-15 20:11:59,715 | INFO | benchmark | C1 Q32 status=no_rag 7.6s
+2026-12-15 20:12:11,242 | INFO | benchmark | C1 Q33 status=no_rag 11.5s
+2026-12-15 20:12:21,814 | INFO | benchmark | C1 Q34 status=no_rag 10.6s
+2026-12-15 20:12:32,956 | INFO | benchmark | C1 Q35 status=no_rag 11.1s
+2026-12-15 20:12:37,060 | INFO | benchmark | C1 Q36 status=no_rag 4.1s
+2026-12-15 20:12:42,428 | INFO | benchmark | C1 Q37 status=no_rag 5.4s
+2026-12-15 20:12:48,628 | INFO | benchmark | C1 Q38 status=no_rag 6.2s
+2026-12-15 20:12:51,918 | INFO | benchmark | C1 Q39 status=no_rag 3.3s
+2026-12-15 20:12:52,618 | INFO | benchmark | C1 Q40 status=no_rag 0.7s
+2026-12-15 20:13:03,139 | INFO | benchmark | C1 Q41 status=no_rag 10.5s
+2026-12-15 20:13:06,580 | INFO | benchmark | C1 Q42 status=no_rag 3.4s
+2026-12-15 20:13:17,870 | INFO | benchmark | C1 Q43 status=no_rag 11.3s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<00:39,  7.23it/s]Loading weights:  80%|████████  | 233/290 [00:00<00:00, 1152.77it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1017.91it/s]
+2026-12-15 20:13:29,565 | INFO | copilot | Q='What is the RISC-V V-extension and how does it differ from c' status=answered valid=[] invalid=[] 10.8s
+2026-12-15 20:13:29,566 | INFO | benchmark | C2 Q01 status=answered 10.8s
+2026-12-15 20:13:37,970 | INFO | copilot | Q='What does the RISC-V B-extension contain and which operation' status=answered valid=[] invalid=[] 8.4s
+2026-12-15 20:13:37,970 | INFO | benchmark | C2 Q02 status=answered 8.4s
+2026-12-15 20:13:44,539 | INFO | copilot | Q='What is the purpose of the RISC-V hypervisor extension (H-ex' status=answered valid=[] invalid=[] 6.6s
+2026-12-15 20:13:44,540 | INFO | benchmark | C2 Q03 status=answered 6.6s
+2026-12-15 20:13:53,841 | INFO | benchmark | C2 Q04 status=insufficient_evidence 9.3s
+2026-12-15 20:14:00,224 | INFO | copilot | Q='How is a golden reference model used in processor verificati' status=answered valid=['P2_C026'] invalid=[] 6.4s
+2026-12-15 20:14:00,225 | INFO | benchmark | C2 Q05 status=answered 6.4s
+2026-12-15 20:14:15,175 | INFO | copilot | Q="What is the Stage 0 'hello world' test in RISC-V CPU verific" status=answered valid=['P2_C033', 'P2_C034'] invalid=[] 14.9s
+2026-12-15 20:14:15,175 | INFO | benchmark | C2 Q06 status=answered 14.9s
+2026-12-15 20:14:29,773 | INFO | copilot | Q='Which verification approach was used for the CV32E40P core a' status=answered valid=['P2_C043'] invalid=[] 14.6s
+2026-12-15 20:14:29,773 | INFO | benchmark | C2 Q07 status=answered 14.6s
+2026-12-15 20:14:34,657 | INFO | copilot | Q='How does the RISC-V verification survey define formal verifi' status=answered valid=['P2_C089'] invalid=[] 4.9s
+2026-12-15 20:14:34,657 | INFO | benchmark | C2 Q08 status=answered 4.9s
+2026-12-15 20:14:40,462 | INFO | copilot | Q='What is lithography hotspot detection and why is it performe' status=answered valid=[] invalid=[] 5.8s
+2026-12-15 20:14:40,462 | INFO | benchmark | C2 Q09 status=answered 5.8s
+2026-12-15 20:14:44,953 | INFO | copilot | Q='What does high-level synthesis (HLS) do in the chip design f' status=answered valid=[] invalid=[] 4.5s
+2026-12-15 20:14:44,953 | INFO | benchmark | C2 Q10 status=answered 4.5s
+2026-12-15 20:14:51,970 | INFO | copilot | Q='Into which two categories does the placement-optimization re' status=answered valid=['P4_C007', 'P4_C008'] invalid=[] 7.0s
+2026-12-15 20:14:51,970 | INFO | benchmark | C2 Q11 status=answered 7.0s
+2026-12-15 20:15:08,712 | INFO | copilot | Q='How have the dominant VLSI placement algorithms evolved over' status=answered valid=['P4_C030', 'P4_C031', 'P4_C006', 'P9_C022'] invalid=[] 16.7s
+2026-12-15 20:15:08,712 | INFO | benchmark | C2 Q12 status=answered 16.7s
+2026-12-15 20:15:16,682 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=['P9_C017'] invalid=[] 8.0s
+2026-12-15 20:15:16,682 | INFO | benchmark | C2 Q13 status=answered 8.0s
+2026-12-15 20:15:28,482 | INFO | copilot | Q='How quickly does the RL chip placement method generate place' status=answered valid=['P5_C066'] invalid=[] 11.8s
+2026-12-15 20:15:28,482 | INFO | benchmark | C2 Q14 status=answered 11.8s
+2026-12-15 20:15:32,594 | INFO | copilot | Q='Why did the RL chip placement work develop a graph neural ne' status=answered valid=['P5_C044'] invalid=[] 4.1s
+2026-12-15 20:15:32,595 | INFO | benchmark | C2 Q15 status=answered 4.1s
+2026-12-15 20:15:40,808 | INFO | copilot | Q='What speedup does DREAMPlace achieve and compared with which' status=answered valid=['P6_C001'] invalid=[] 8.2s
+2026-12-15 20:15:40,809 | INFO | benchmark | C2 Q16 status=answered 8.2s
+2026-12-15 20:15:54,244 | INFO | copilot | Q='What are the three steps of analytical placement described i' status=answered valid=['P6_C008'] invalid=[] 13.4s
+2026-12-15 20:15:54,245 | INFO | benchmark | C2 Q17 status=answered 13.4s
+2026-12-15 20:16:01,831 | INFO | copilot | Q='What is the goal of the OpenROAD project?' status=answered valid=['P7_C004'] invalid=[] 7.6s
+2026-12-15 20:16:01,832 | INFO | benchmark | C2 Q18 status=answered 7.6s
+2026-12-15 20:16:08,412 | INFO | copilot | Q='What is METRICS 2.0 in the OpenROAD project?' status=answered valid=['P7_C028'] invalid=[] 6.6s
+2026-12-15 20:16:08,412 | INFO | benchmark | C2 Q19 status=answered 6.6s
+2026-12-15 20:16:15,640 | INFO | copilot | Q='How does the hardware accelerator survey structure its taxon' status=answered valid=['P8_C000'] invalid=[] 7.2s
+2026-12-15 20:16:15,641 | INFO | benchmark | C2 Q20 status=answered 7.2s
+2026-12-15 20:16:19,231 | INFO | copilot | Q='Which technology is most adopted for processing-in-memory (P' status=answered valid=['P8_C115'] invalid=[] 3.6s
+2026-12-15 20:16:19,232 | INFO | benchmark | C2 Q21 status=answered 3.6s
+2026-12-15 20:16:24,053 | INFO | copilot | Q='What is kernelized placement according to the intelligent an' status=answered valid=['P9_C035'] invalid=[] 4.8s
+2026-12-15 20:16:24,053 | INFO | benchmark | C2 Q22 status=answered 4.8s
+2026-12-15 20:16:34,279 | INFO | copilot | Q='Into which three subareas does the ML-based routing survey g' status=answered valid=['P10_C003', 'P10_C015', 'P10_C035', 'P10_C000'] invalid=[] 10.2s
+2026-12-15 20:16:34,279 | INFO | benchmark | C2 Q23 status=answered 10.2s
+2026-12-15 20:16:41,647 | INFO | copilot | Q='How can ReRAM be used in AI accelerators, according to the D' status=answered valid=[] invalid=[] 7.4s
+2026-12-15 20:16:41,647 | INFO | benchmark | C2 Q24 status=answered 7.4s
+2026-12-15 20:16:57,253 | INFO | copilot | Q="How is the TPU's systolic array related to accelerator dataf" status=answered valid=['P11_C035', 'P8_C025', 'P14_C051'] invalid=[] 15.6s
+2026-12-15 20:16:57,253 | INFO | benchmark | C2 Q25 status=answered 15.6s
+2026-12-15 20:17:08,044 | INFO | copilot | Q='Why are placement and routing considered challenging problem' status=answered valid=['P12_C001', 'P12_C003', 'P3_C010', 'P12_C004'] invalid=[] 10.8s
+2026-12-15 20:17:08,044 | INFO | benchmark | C2 Q26 status=answered 10.8s
+2026-12-15 20:17:16,558 | INFO | copilot | Q='What is Quickloop and which accelerator does it explore?' status=answered valid=['P13_C002'] invalid=[] 8.5s
+2026-12-15 20:17:16,559 | INFO | benchmark | C2 Q27 status=answered 8.5s
+2026-12-15 20:17:26,238 | INFO | copilot | Q='What constraints do edge DNN accelerators operate under comp' status=answered valid=['P14_C081'] invalid=[] 9.7s
+2026-12-15 20:17:26,238 | INFO | benchmark | C2 Q28 status=answered 9.7s
+2026-12-15 20:17:38,932 | INFO | copilot | Q='How does the Eyeriss row-stationary dataflow decompose a con' status=answered valid=['P14_C088'] invalid=[] 12.7s
+2026-12-15 20:17:38,932 | INFO | benchmark | C2 Q29 status=answered 12.7s
+2026-12-15 20:17:52,994 | INFO | copilot | Q='How much more energy efficient is the Eyeriss row-stationary' status=answered valid=['P15_C044'] invalid=[] 14.1s
+2026-12-15 20:17:52,995 | INFO | benchmark | C2 Q30 status=answered 14.1s
+2026-12-15 20:17:58,146 | INFO | copilot | Q='What are the two main components of Timeloop?' status=answered valid=['P16_C018'] invalid=[] 5.2s
+2026-12-15 20:17:58,146 | INFO | benchmark | C2 Q31 status=answered 5.2s
+2026-12-15 20:18:06,554 | INFO | copilot | Q='How do DREAMPlace and the reinforcement-learning chip placem' status=answered valid=[] invalid=[] 8.4s
+2026-12-15 20:18:06,555 | INFO | benchmark | C2 Q32 status=answered 8.4s
+2026-12-15 20:18:17,700 | INFO | copilot | Q='Compare the dataflow of Eyeriss with the dataflow of the TPU' status=answered valid=['P15_C044'] invalid=[] 11.1s
+2026-12-15 20:18:17,700 | INFO | benchmark | C2 Q33 status=answered 11.1s
+2026-12-15 20:18:32,205 | INFO | copilot | Q='What do the accelerator surveys in the corpus say about ReRA' status=answered valid=['P11_C039', 'P8_C115', 'P8_C114', 'P8_C258'] invalid=[] 14.5s
+2026-12-15 20:18:32,205 | INFO | benchmark | C2 Q34 status=answered 14.5s
+2026-12-15 20:18:38,649 | INFO | copilot | Q='How do Timeloop and Quickloop differ in how they evaluate DN' status=answered valid=['P16_C051'] invalid=[] 6.4s
+2026-12-15 20:18:38,650 | INFO | benchmark | C2 Q35 status=answered 6.4s
+2026-12-15 20:18:43,920 | INFO | copilot | Q='What clock frequency and die area did the 2024 OpenTitan Ear' status=answered valid=['P14_C126'] invalid=[] 5.3s
+2026-12-15 20:18:43,920 | INFO | benchmark | C2 Q36 status=answered 5.3s
+2026-12-15 20:18:51,689 | INFO | copilot | Q='What is the retail price of the SiFive HiFive Unmatched RISC' status=answered valid=['P1_C010'] invalid=[] 7.8s
+2026-12-15 20:18:51,689 | INFO | benchmark | C2 Q37 status=answered 7.8s
+2026-12-15 20:18:54,781 | INFO | copilot | Q='How many macros were placed by AlphaChip in the TPU v5e floo' status=answered valid=['P7_C013'] invalid=[] 3.1s
+2026-12-15 20:18:54,781 | INFO | benchmark | C2 Q38 status=answered 3.1s
+2026-12-15 20:18:58,318 | INFO | copilot | Q='What SPECint2017 score did the Tenstorrent Ascalon RISC-V co' status=answered valid=['P1_C016'] invalid=[] 3.5s
+2026-12-15 20:18:58,319 | INFO | benchmark | C2 Q39 status=answered 3.5s
+2026-12-15 20:18:58,365 | INFO | benchmark | C2 Q40 status=out_of_domain 0.0s
+2026-12-15 20:18:58,412 | INFO | benchmark | C2 Q41 status=out_of_domain 0.0s
+2026-12-15 20:18:58,459 | INFO | benchmark | C2 Q42 status=out_of_domain 0.0s
+2026-12-15 20:18:58,506 | INFO | benchmark | C2 Q43 status=out_of_domain 0.0s
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<00:40,  7.19it/s]Loading weights:  84%|████████▍ | 244/290 [00:00<00:00, 1196.59it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1069.80it/s]
+2026-12-15 20:19:05,561 | INFO | copilot | Q='What is the RISC-V V-extension and how does it differ from c' status=answered valid=['P1_C024'] invalid=[] 5.9s
+2026-12-15 20:19:05,562 | INFO | benchmark | C3 Q01 status=answered 5.9s
+2026-12-15 20:19:08,714 | INFO | benchmark | C3 Q02 status=insufficient_evidence 3.2s
+2026-12-15 20:19:14,154 | INFO | copilot | Q='What is the purpose of the RISC-V hypervisor extension (H-ex' status=answered valid=['P1_C029'] invalid=[] 5.4s
+2026-12-15 20:19:14,154 | INFO | benchmark | C3 Q03 status=answered 5.4s
+2026-12-15 20:19:17,881 | INFO | benchmark | C3 Q04 status=insufficient_evidence 3.7s
+2026-12-15 20:19:24,855 | INFO | copilot | Q='How is a golden reference model used in processor verificati' status=answered valid=['P2_C026'] invalid=[] 7.0s
+2026-12-15 20:19:24,855 | INFO | benchmark | C3 Q05 status=answered 7.0s
+2026-12-15 20:19:27,773 | INFO | benchmark | C3 Q06 status=insufficient_evidence 2.9s
+2026-12-15 20:19:32,014 | INFO | copilot | Q='Which verification approach was used for the CV32E40P core a' status=answered valid=['P2_C042'] invalid=[] 4.2s
+2026-12-15 20:19:32,015 | INFO | benchmark | C3 Q07 status=answered 4.2s
+2026-12-15 20:19:36,261 | INFO | copilot | Q='How does the RISC-V verification survey define formal verifi' status=answered valid=['P2_C001'] invalid=[] 4.2s
+2026-12-15 20:19:36,261 | INFO | benchmark | C3 Q08 status=answered 4.2s
+2026-12-15 20:19:39,662 | INFO | copilot | Q='What is lithography hotspot detection and why is it performe' status=answered valid=[] invalid=[] 3.4s
+2026-12-15 20:19:39,662 | INFO | benchmark | C3 Q09 status=answered 3.4s
+2026-12-15 20:19:45,509 | INFO | copilot | Q='What does high-level synthesis (HLS) do in the chip design f' status=answered valid=['P3_C008'] invalid=[] 5.8s
+2026-12-15 20:19:45,509 | INFO | benchmark | C3 Q10 status=answered 5.8s
+2026-12-15 20:19:48,553 | INFO | benchmark | C3 Q11 status=insufficient_evidence 3.0s
+2026-12-15 20:19:53,817 | INFO | copilot | Q='How have the dominant VLSI placement algorithms evolved over' status=answered valid=['P4_C031'] invalid=[] 5.3s
+2026-12-15 20:19:53,818 | INFO | benchmark | C3 Q12 status=answered 5.3s
+2026-12-15 20:19:59,252 | INFO | copilot | Q='What reward does the reinforcement-learning chip placement a' status=answered valid=['P5_C035'] invalid=[] 5.4s
+2026-12-15 20:19:59,252 | INFO | benchmark | C3 Q13 status=answered 5.4s
+2026-12-15 20:20:02,488 | INFO | benchmark | C3 Q14 status=insufficient_evidence 3.2s
+2026-12-15 20:20:05,377 | INFO | benchmark | C3 Q15 status=insufficient_evidence 2.9s
+2026-12-15 20:20:08,474 | INFO | benchmark | C3 Q16 status=insufficient_evidence 3.1s
+2026-12-15 20:20:11,332 | INFO | benchmark | C3 Q17 status=insufficient_evidence 2.9s
+2026-12-15 20:20:16,575 | INFO | copilot | Q='What is the goal of the OpenROAD project?' status=answered valid=['P7_C004'] invalid=[] 5.2s
+2026-12-15 20:20:16,575 | INFO | benchmark | C3 Q18 status=answered 5.2s
+2026-12-15 20:20:19,147 | INFO | benchmark | C3 Q19 status=insufficient_evidence 2.6s
+2026-12-15 20:20:22,305 | INFO | benchmark | C3 Q20 status=insufficient_evidence 3.2s
+2026-12-15 20:20:25,407 | INFO | benchmark | C3 Q21 status=insufficient_evidence 3.1s
+2026-12-15 20:20:31,188 | INFO | copilot | Q='What is kernelized placement according to the intelligent an' status=answered valid=['P9_C035'] invalid=[] 5.8s
+2026-12-15 20:20:31,189 | INFO | benchmark | C3 Q22 status=answered 5.8s
+2026-12-15 20:20:34,342 | INFO | benchmark | C3 Q23 status=insufficient_evidence 3.2s
+2026-12-15 20:20:37,339 | INFO | benchmark | C3 Q24 status=insufficient_evidence 3.0s
+2026-12-15 20:20:40,683 | INFO | benchmark | C3 Q25 status=insufficient_evidence 3.3s
+2026-12-15 20:20:43,596 | INFO | benchmark | C3 Q26 status=insufficient_evidence 2.9s
+2026-12-15 20:20:48,545 | INFO | copilot | Q='What is Quickloop and which accelerator does it explore?' status=answered valid=['P13_C002'] invalid=[] 4.9s
+2026-12-15 20:20:48,546 | INFO | benchmark | C3 Q27 status=answered 4.9s
+2026-12-15 20:20:54,062 | INFO | copilot | Q='What constraints do edge DNN accelerators operate under comp' status=answered valid=[] invalid=[] 5.5s
+2026-12-15 20:20:54,062 | INFO | benchmark | C3 Q28 status=answered 5.5s
+2026-12-15 20:20:57,277 | INFO | benchmark | C3 Q29 status=insufficient_evidence 3.2s
+2026-12-15 20:21:00,920 | INFO | benchmark | C3 Q30 status=insufficient_evidence 3.6s
+2026-12-15 20:21:05,928 | INFO | copilot | Q='What are the two main components of Timeloop?' status=answered valid=['P16_C018'] invalid=[] 5.0s
+2026-12-15 20:21:05,929 | INFO | benchmark | C3 Q31 status=answered 5.0s
+2026-12-15 20:21:09,004 | INFO | benchmark | C3 Q32 status=insufficient_evidence 3.1s
+2026-12-15 20:21:17,976 | INFO | copilot | Q='Compare the dataflow of Eyeriss with the dataflow of the TPU' status=answered valid=[] invalid=[] 9.0s
+2026-12-15 20:21:17,977 | INFO | benchmark | C3 Q33 status=answered 9.0s
+2026-12-15 20:21:20,785 | INFO | benchmark | C3 Q34 status=insufficient_evidence 2.8s
+2026-12-15 20:21:23,382 | INFO | benchmark | C3 Q35 status=insufficient_evidence 2.6s
+2026-12-15 20:21:28,438 | INFO | copilot | Q='What clock frequency and die area did the 2024 OpenTitan Ear' status=answered valid=['P14_C119'] invalid=[] 5.1s
+2026-12-15 20:21:28,438 | INFO | benchmark | C3 Q36 status=answered 5.1s
+2026-12-15 20:21:31,570 | INFO | benchmark | C3 Q37 status=insufficient_evidence 3.1s
+2026-12-15 20:21:34,544 | INFO | benchmark | C3 Q38 status=insufficient_evidence 3.0s
+2026-12-15 20:21:37,528 | INFO | benchmark | C3 Q39 status=insufficient_evidence 3.0s
+2026-12-15 20:21:37,556 | INFO | benchmark | C3 Q40 status=out_of_domain 0.0s
+2026-12-15 20:21:37,582 | INFO | benchmark | C3 Q41 status=out_of_domain 0.0s
+2026-12-15 20:21:37,609 | INFO | benchmark | C3 Q42 status=out_of_domain 0.0s
+2026-12-15 20:21:37,635 | INFO | benchmark | C3 Q43 status=out_of_domain 0.0s
+Loading weights:   0%|          | 0/106 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 23/106 [00:00<00:00, 229.10it/s]Loading weights:  47%|████▋     | 50/106 [00:00<00:00, 247.82it/s]Loading weights: 100%|██████████| 106/106 [00:00<00:00, 485.78it/s]
+                                                 0               1               2
+config                                          C1              C2              C3
+name                             Base LLM (no RAG)  Base LLM + RAG  LoRA LLM + RAG
+n_questions                                     43              43              43
+answer_rate_answerable                         1.0        0.971429        0.428571
+false_refusal_rate                             0.0        0.028571        0.571429
+insufficient_abstention_rate                   0.0             0.0            0.75
+ood_refusal_rate                               0.0             1.0             1.0
+rougeL_f                                  0.124197        0.267875        0.098695
+key_fact_recall                           0.147143            0.45        0.084286
+gold_support                              0.030431        0.145833        0.066667
+latency_mean_s                            7.378583        7.899834        3.672258
+latency_p50_s                             7.165306        7.585849        3.156835
+latency_answerable_mean_s                 7.782058         9.13847        4.104621
+faithfulness                                   NaN        0.339583        0.266667
+format_compliance                              NaN             0.5             0.8
+has_valid_citation                             NaN        0.794118             0.8
+citation_validity                              NaN             1.0             1.0
+citation_gold_paper_precision                  NaN        0.882716             1.0
+citation_gold_section_precision                NaN        0.466049             0.5
+claims_supported                               NaN        0.769223             1.0
+cross_paper_conflation_rate                    NaN        0.147059             0.0

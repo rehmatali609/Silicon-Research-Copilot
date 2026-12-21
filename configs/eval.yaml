@@ -1,0 +1,14 @@
+# Benchmark / evaluation settings
+benchmark_path: data/evaluation/benchmark.json
+results_dir: results/metrics
+recall_ks: [1, 3, 5, 10]
+nli_model: cross-encoder/nli-deberta-v3-small   # automated faithfulness judge (Apache-2.0)
+faithfulness_entail_threshold: 0.5
+configurations:
+  C1: {name: "Base LLM (no RAG)", use_rag: false, adapter: null}
+  C2: {name: "Base LLM + RAG", use_rag: true, adapter: null}
+  C3: {name: "LoRA LLM + RAG", use_rag: true, adapter: results/phase3/adapter}
+ablation:
+  chunk_sizes: [500, 900, 1400]
+  retrieval_modes: [dense, bm25, hybrid]
+  top_ks: [1, 3, 5, 10]

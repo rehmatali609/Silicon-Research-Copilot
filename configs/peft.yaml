@@ -1,0 +1,35 @@
+# Phase 3 - LoRA / QLoRA parameter-efficient fine-tuning
+seed: 42
+base_model: Qwen/Qwen2.5-0.5B-Instruct
+dataset:
+  train_path: data/processed/sft_train.jsonl
+  val_path: data/processed/sft_val.jsonl
+  n_answerable: 330
+  n_multi_chunk: 80
+  n_insufficient: 70
+  n_out_of_domain: 40
+  val_fraction: 0.12
+  contexts_per_example: 4
+  max_context_chars: 700
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.05
+  target_modules: [q_proj, k_proj, v_proj, o_proj]
+  bias: none
+training:
+  mode: lora_fp32_cpu            # lora_fp32_cpu (local) | qlora_4bit_gpu (Colab, see notebook)
+  epochs: 1
+  learning_rate: 2.0e-4
+  per_device_batch_size: 1
+  gradient_accumulation_steps: 8
+  max_seq_len: 1280
+  warmup_ratio: 0.05
+  logging_steps: 5
+  eval_every_steps: 20
+  output_dir: results/phase3/adapter
+qlora:                            # used only by the Colab GPU workflow
+  load_in_4bit: true
+  bnb_4bit_quant_type: nf4
+  bnb_4bit_compute_dtype: float16
+  bnb_4bit_use_double_quant: true

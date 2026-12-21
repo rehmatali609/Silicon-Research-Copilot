@@ -1,0 +1,32 @@
+[
+  {
+    "input": "we run the same experiments as in section <unk> but with the fc layers of alexnet. fig. 14 shows the results of 6 dataflows under a pe array size of 1024. the results for other pe array sizes show the same trend. the batch size now starts f",
+    "gold": "accelerators",
+    "pred": "accelerators",
+    "confidence": 0.997
+  },
+  {
+    "input": "node embeddings are denoted by <unk> for 1 < = i < = n, where n is the total number of macros and standard cell clusters. <unk> edges connecting nodes vi and <unk> are represented as <unk>. both edge (<unk>) and node (vi) embeddings are ran",
+    "gold": "placement",
+    "pred": "placement",
+    "confidence": 0.824
+  },
+  {
+    "input": "formal verification is a way to check the functionality and correctness of a design through mathematical methods. typically, verification starts with a top-down approach where a high-level block diagram of a design is verified with mathemat",
+    "gold": "riscv_verification",
+    "pred": "riscv_verification",
+    "confidence": 0.927
+  },
+  {
+    "input": "to extract more <unk> and compact knowledge from previous verification experiences, rule learning techniques also play a role in cdg problems. <unk> et al. [69] apply a decision tree for rule learning of microarchitecture behaviors. <unk> e",
+    "gold": "eda",
+    "pred": "eda",
+    "confidence": 0.952
+  },
+  {
+    "input": "ordering rules, providing more freedom for hardware implementation and performance optimization. the ztso-extension provides a risc-v total store ordering (<unk>) memory model, which is an extension of rvwmo. similar to the strong memory mo",
+    "gold": "riscv_isa",
+    "pred": "riscv_isa",
+    "confidence": 0.78
+  }
+]
